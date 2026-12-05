@@ -1,110 +1,7 @@
 {
-  "henta": "2026-11-24",
+  "henta": "2026-12-05",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "tittel": "The Hunger Games: Sunrise on the Reaping",
-      "sjanger": "Eventyr, Action",
-      "aldersgrense": "12",
-      "lengd": 158,
-      "omtale": "HUNGER GAMES er tilbake på arenaen, der den unge Haymitch er valgt ut som Distrikt 12s deltaker til den andre Quarter Quell.\n\nSUNRISE ON THE REAPING er den nyeste forhistorien i Hunger Games-sagaen, og utspiller seg 24 år før hendelsene i Katniss Everdeens originale trilogi, noe som plasserer den omtrent fire tiår etter den siste fortellingen The Hunger Games: The Ballad of Songbirds & Snakes. Historien dreier seg om det skjebnesvangre året da Haymitch Abernathy, Katniss' og Peetas fremtidige mentor, blir valgt ut til å delta i den andre Quarter Quell, en begivenhet som drastisk endrer spillereglene for dødslekene. I motsetning til de vanlige to tributtene per distrikt skal hvert distrikt i stedet sende fire, noe som resulterer i 48 deltakere i arenaen – det største antallet i Panems historie, dobbelt så mange ofre og en enda lavere sjanse for overlevelse.",
-      "visingar": [
-        {
-          "dato": "2026-11-27",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10760"
-        },
-        {
-          "dato": "2026-12-11",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10837"
-        }
-      ]
-    },
-    {
-      "id": "hexe-det-magiske-riket",
-      "tittel": "Hexe: det magiske riket",
-      "sjanger": "Familiefilm, Eventyr, Animasjon",
-      "aldersgrense": "6",
-      "lengd": 109,
-      "omtale": "En magisk oppveksthistorie fra Walt Disney Animation Studios\n\nBillie er en impulsiv og ukonvensjonell tenåringsjente. En dag oppdager hun hemmelige magiske evner som kaster henne inn i en spektakulær reise til et enormt, magisk rike kalt Hexe.",
-      "visingar": [
-        {
-          "dato": "2026-11-29",
-          "tid": "17:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10743"
-        },
-        {
-          "dato": "2026-12-13",
-          "tid": "17:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10835"
-        }
-      ]
-    },
-    {
-      "id": "ebenezer",
-      "tittel": "Ebenezer",
-      "sjanger": "Sort komedie, Fantasy, Drama",
-      "aldersgrense": "12",
-      "lengd": 115,
-      "omtale": "En tolkning av Charles Dickens' klassiske eventyr\n\nEn spennende spøkelseshistorie basert på Charles Dickens' klassiske julefortelling om Ebenezer Scrooge. Johnny Depp gjør comeback i rollen som den sure og gniene Scrooge, hvis uskikkelige atferd blir konfrontert av tre spøkelser som representerer hans fortid, nåtid og fremtid.",
-      "visingar": [
-        {
-          "dato": "2026-11-29",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10821"
-        }
-      ]
-    },
-    {
-      "id": "wild-horse-nine",
-      "tittel": "Wild Horse Nine",
-      "sjanger": "Sort komedie, Drama",
-      "aldersgrense": "15",
-      "lengd": 116,
-      "omtale": "Wild Horse Nine er en film av Oscar-vinner Martin McDonagh (The Banshees of Inisherin, Three Billboards Outside Ebbing, Missouri).\n\nKort tid før statskuppet i Chile i 1973 blir CIA-agentene Chris (Malkovich) og Lee (Rockwell) sendt fra Santiago til Påskeøya. De mangeårige partnerne terger hverandre både med sine mørke fortider og med nye konspirasjonsteorier, mens Chris knytter bekjentskap med et par opprørske studenter (di Giralamo og Salas), noe som kan snu hele turen på hodet.",
-      "visingar": [
-        {
-          "dato": "2026-12-04",
-          "tid": "19:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10748"
-        },
-        {
-          "dato": "2026-12-06",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10750"
-        }
-      ]
-    },
     {
       "id": "katten-med-hatten",
       "tittel": "Katten med hatten",
@@ -121,6 +18,34 @@
           "tale": "Original tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10749"
+        }
+      ]
+    },
+    {
+      "id": "wild-horse-nine",
+      "tittel": "Wild Horse Nine",
+      "sjanger": "Sort komedie, Drama",
+      "aldersgrense": "15",
+      "lengd": 116,
+      "omtale": "Wild Horse Nine er en film av Oscar-vinner Martin McDonagh (The Banshees of Inisherin, Three Billboards Outside Ebbing, Missouri).\n\nKort tid før statskuppet i Chile i 1973 blir CIA-agentene Chris (Malkovich) og Lee (Rockwell) sendt fra Santiago til Påskeøya. De mangeårige partnerne terger hverandre både med sine mørke fortider og med nye konspirasjonsteorier, mens Chris knytter bekjentskap med et par opprørske studenter (di Giralamo og Salas), noe som kan snu hele turen på hodet.",
+      "visingar": [
+        {
+          "dato": "2026-12-06",
+          "tid": "19:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10750"
+        },
+        {
+          "dato": "2026-12-13",
+          "tid": "19:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10836"
         }
       ]
     },
@@ -142,11 +67,105 @@
       ]
     },
     {
+      "id": "pensjonskuppet",
+      "tittel": "Pensjonskuppet",
+      "sjanger": "Komedie, Action",
+      "aldersgrense": "9",
+      "lengd": 110,
+      "omtale": "Årets villeste komedie!\n\nEtter 40 år som lojal hjemmeværende kone, får Annema sparken - til fordel for en yngre modell. Sammen med karrierekvinnen Nina, som går ut på dato for arbeidslivet, og rebellen Mona, bestemmer trioen seg for å pensjonere seg fra lovlydigheten. De planlegger et umulig kupp: å rane selveste Oljefondet. En ellevill komedie om en høyst uventet førtidspensjon.",
+      "visingar": [
+        {
+          "dato": "2026-12-09",
+          "tid": "19:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10847"
+        }
+      ]
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "tittel": "The Hunger Games: Sunrise on the Reaping",
+      "sjanger": "Eventyr, Action",
+      "aldersgrense": "12",
+      "lengd": 158,
+      "omtale": "HUNGER GAMES er tilbake på arenaen, der den unge Haymitch er valgt ut som Distrikt 12s deltaker til den andre Quarter Quell.\n\nSUNRISE ON THE REAPING er den nyeste forhistorien i Hunger Games-sagaen, og utspiller seg 24 år før hendelsene i Katniss Everdeens originale trilogi, noe som plasserer den omtrent fire tiår etter den siste fortellingen The Hunger Games: The Ballad of Songbirds & Snakes. Historien dreier seg om det skjebnesvangre året da Haymitch Abernathy, Katniss' og Peetas fremtidige mentor, blir valgt ut til å delta i den andre Quarter Quell, en begivenhet som drastisk endrer spillereglene for dødslekene. I motsetning til de vanlige to tributtene per distrikt skal hvert distrikt i stedet sende fire, noe som resulterer i 48 deltakere i arenaen – det største antallet i Panems historie, dobbelt så mange ofre og en enda lavere sjanse for overlevelse.",
+      "visingar": [
+        {
+          "dato": "2026-12-11",
+          "tid": "19:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10837"
+        }
+      ]
+    },
+    {
+      "id": "julenissens-verksted",
+      "tittel": "Julenissens verksted",
+      "sjanger": "Familiefilm, Barnefilm, Animasjon",
+      "aldersgrense": "A",
+      "lengd": 73,
+      "omtale": "Bli med på en eventyrlig reise på jakt etter Julenissens verksted - en film for hele familien, fylt med humor, kjente sanger, ekte julestemning og et julebudskap som vil varme i vinterkulda.\n\nDa ni år gamle Mari en natt våkner og oppdager en nisse på soverommet sitt, blir det starten på et juleeventyr utenom det vanlige. Med en gjenglemt nissevott som eneste spor legger hun, farmor og en meget skeptisk pappa ut på en eventyrlig ferd for å finne julenissen, mens vottens eier, nissens lille hjelper Stompen, gjør alt han kan for å stoppe dem. For Julenissens verksted kan nemlig ikke bli oppdaget, det vil være katastrofe!\n\nFerden går gjennom skog, hei og vakre vinterlandskap. Men utfordringene er også mange - de må også forbi skogens vokter, Kjerringa med staven, og kjempe seg gjennom en fryktelig snøstorm.\n\nReisen er ikke bare spennende - den åpner også familiens øyne for hverandre, og de innser til slutt hva julens virkelige magi er.\n\nGjør klar for årets julefilm for hele familien, spekket med julestemning og kjente Thorbjørn Egner-sanger, som Kaptein Sorte Bill, Dyrene i Afrika og Det snør det snør – fremført av noen av landets fremste artister, deriblant Sissel Kyrkjebø.",
+      "visingar": [
+        {
+          "dato": "2026-12-13",
+          "tid": "15:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10839"
+        }
+      ]
+    },
+    {
+      "id": "hexe-det-magiske-riket",
+      "tittel": "Hexe: det magiske riket",
+      "sjanger": "Familiefilm, Eventyr, Animasjon",
+      "aldersgrense": "6",
+      "lengd": 109,
+      "omtale": "En magisk oppveksthistorie fra Walt Disney Animation Studios\n\nBillie er en impulsiv og ukonvensjonell tenåringsjente. En dag oppdager hun hemmelige magiske evner som kaster henne inn i en spektakulær reise til et enormt, magisk rike kalt Hexe.",
+      "visingar": [
+        {
+          "dato": "2026-12-13",
+          "tid": "17:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10835"
+        }
+      ]
+    },
+    {
+      "id": "grete-og-den-cubanske-pianisten",
+      "tittel": "Grete og den cubanske pianisten",
+      "sjanger": "Dokumentar",
+      "lengd": 73,
+      "omtale": "En varm og poetisk dokumentar om musikkens kraft, store drømmer og livets uventede vendinger.\n\nHva er sjansen for at en middelaldrende logoped fra Stavanger havner på plateinnspilling med jazzlegender i New York? Grete Skarpeid er nyskilt og i en brytningstid i livet når hun går alene på jazzkonsert på Voss, og tilfeldigvis kommer i prat med den cubansk-amerikanske stjernepianisten Aruán Ortiz. Hun spiller noen av sine egne sanger for ham fra mobilen, og møtet blir starten på et eventyr. Ortiz inviterer henne til New York, hvor hun spiller inn debutalbumet sitt med internasjonalt anerkjente musikere, og de opptrer også sammen under Havannas legendariske jazzfestival.\n\nRegissør Vigdis Nielsen følger Grete fra Voss til New York og Cuba mens hun satser alt på å oppfylle barndomsdrømmen. Veien dit krever både mot, penger og hardt arbeid, men i godt voksen alder griper Grete muligheten – det er nå eller aldri. Idet barndomsdrømmen endelig blir virkelighet, tar livet nok en uventet vending. GRETE OG DEN CUBANSKE PIANISTEN er en varm og poetisk dokumentar om musikkens kraft og å våge å følge hjertet – uansett hvor i livet man befinner seg.",
+      "visingar": [
+        {
+          "dato": "2026-12-16",
+          "tid": "11:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Engelsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10854"
+        }
+      ]
+    },
+    {
       "id": "dune-part-three",
       "tittel": "Dune: Part Three",
       "sjanger": "Sci-Fi, Drama, Action",
       "aldersgrense": "15",
-      "lengd": 140,
+      "lengd": 150,
       "omtale": "Alt har ledet til dette øyeblikket.\n\nWarner Bros. Pictures og Legendary Pictures presenterer DUNE: PART THREE, den episke avslutningen på den Oscar-nominerte filmskaperen Denis Villeneuves prisbelønnede trilogi.\n\nDUNE: PART THREE finner sted nesten to tiår etter at Paul Atreides tok kontroll over imperiet. Som hensynsløs keiser må Paul møte konsekvensene av sitt styre, når gamle allierte vender tilbake, skremmende nye trusler dukker opp, og svik lurer i skyggene. Hjemsøkt av visjoner om imperiets kollaps og gjenkomsten av sin tapte kjærlighet, blir Paul dratt inn i en omfattende konspirasjon, med Chani i sentrum av mysteriet. Mens opprør brygger og fiender nærmer seg, må Paul konfrontere maktens sanne pris og skjebnen til dem han elsker mest.\n\nFilmen har Oscar-nominerte Timothée Chalamet, Zendaya, Jason Momoa, Oscar-nominerte Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Oscar-nominerte Charlotte Rampling, Anya Taylor-Joy og Robert Pattinson, samt Oscar-vinner Javier Bardem på rollelisten.\n\nVilleneuve regisserer etter et manus av Villeneuve og Brian K. Vaughan, basert på romanene skrevet av Frank Herbert. Filmen er produsert av Oscar-nominerte Mary Parent, Cale Boyter, Villeneuve og Tanya Lapointe, og Joe Caracciolo, og har eksekutive produsenter Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison og Jessica Derhammer.\n\nBak kameraet har Villeneuve med seg den Oscar-vinnende fotografen Linus Sandgren, den Oscar-vinnende produksjonsdesigneren Patrice Vermette, den Oscar-vinnende klipperen Joe Walker, den Oscar-nominerte kostymedesigneren Jacqueline West, den Oscar-nominerte castingansvarlige Francine Maisler og den Oscar-vinnende komponisten Hans Zimmer.\n\nWarner Bros. Pictures og Legendary Pictures presenterer en film av Denis Villeneuve, DUNE: PART THREE, på kino over hele landet fra 16. desember.",
       "visingar": [
         {
@@ -182,7 +201,7 @@
       "id": "avengers-doomsday",
       "tittel": "Avengers: Doomsday",
       "sjanger": "Eventyr, Action, Superheltfilm",
-      "lengd": 165,
+      "lengd": 149,
       "omtale": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.",
       "visingar": [
         {
@@ -254,7 +273,7 @@
           "tid": "17:00",
           "sal": "Gloppen Kino",
           "format": "2D",
-          "tale": "Original tale",
+          "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10753"
         },
@@ -263,7 +282,7 @@
           "tid": "17:30",
           "sal": "Gloppen Kino",
           "format": "2D",
-          "tale": "Original tale",
+          "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10758"
         },
@@ -272,9 +291,37 @@
           "tid": "15:00",
           "sal": "Gloppen Kino",
           "format": "2D",
-          "tale": "Original tale",
+          "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10834"
+        }
+      ]
+    },
+    {
+      "id": "jumanji-open-world",
+      "tittel": "Jumanji: Open World",
+      "sjanger": "Komedie, Eventyr, Action",
+      "aldersgrense": "9",
+      "lengd": 120,
+      "omtale": "OUR WORLD. NEW RULES. ONE FINAL GAME.\n\nDenne julen gjenforenes Dwayne Johnson, Jack Black, Kevin Hart og Karen Gillan i Jumanji: Open World – det vanvittig morsomme siste kapittelet i den verdenskjente og elskede action- og eventyrtrilogien. Heltene våre har sluppet levende fra Jumanjis farlige jungler før, men denne gangen bryter Jumanji ut av spillkonsollen og slipper kaoset løs i vår verden.",
+      "visingar": [
+        {
+          "dato": "2026-12-28",
+          "tid": "17:15",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10843"
+        },
+        {
+          "dato": "2026-12-29",
+          "tid": "19:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10846"
         }
       ]
     }

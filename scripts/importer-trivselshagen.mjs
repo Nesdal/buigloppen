@@ -252,7 +252,7 @@ async function hentKino() {
 
 function kategori(tittel, tekst) {
   const t = `${tittel} ${tekst}`.toLowerCase();
-  if (/senioruniversitet|foredrag|kurs|seminar/.test(t)) return 'kurs';
+  if (/senioruniversitet|f[oø]redrag|kurs|seminar/.test(t)) return 'kurs';
   if (/folkemøte|informasjonsmøte/.test(t)) return 'samfunn';
   return 'kultur';
 }
@@ -292,6 +292,9 @@ function kortTekst(avsnitt, tittel) {
   return ut.length > 240 ? ut.slice(0, 237).replace(/\s+\S*$/, '') + ' …' : ut;
 }
 
+// Interne arrangement (t.d. for tilsette i kommunen) som ikkje er opne for publikum.
+const IKKJE_OPE = /tilsettesamling|tilsettefest|personalfest|personalmøte/i;
+
 const ebillettId = (e) => Number(e.url.split('/').pop()) || 0;
 
 async function hentArrangement() {
@@ -313,6 +316,7 @@ async function hentArrangement() {
   for (const e of etterId) {
     const dato = e.startDate?.slice(0, 10);
     if (!dato || dato < idag) continue;
+    if (IKKJE_OPE.test(rydd(e.name))) continue;
     const nokkel = `${rydd(e.name)}|${e.startDate}`;
     if (sett.has(nokkel)) continue;
     sett.add(nokkel);

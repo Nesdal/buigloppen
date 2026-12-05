@@ -1,0 +1,49 @@
+# Hentar arrangement og kinoprogram kvar natt og pushar endringane til main.
+# Vercel byggjer og publiserer sida på nytt når det kjem ein ny commit.
+name: Nattleg import
+
+on:
+  schedule:
+    # Kl. 02:00 UTC = 03:00 norsk vintertid, 04:00 sommartid.
+    - cron: '0 2 * * *'
+  # Gjer det mogleg å køyre importen for hand frå Actions-fana.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nattleg-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Hent arrangement og kino
+        run: npm run import
+
+      - name: Køyr testane
+        run: npx ng test --watch=false
+
+      - name: Commit og push dersom noko er endra
+        run: |
+          if git diff --quiet; then
+            echo "Ingen endringar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/app/data/aktivitetar.json src/app/data/kino.json
+          git commit -m "Nattleg import av arrangement og kinoprogram"
+          git push

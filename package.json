@@ -10,7 +10,8 @@
     "eksport:csv": "node scripts/eksport-csv.mjs",
     "import:visit-gloppen": "node scripts/importer-visit-gloppen.mjs",
     "import:trivselshagen": "node scripts/importer-trivselshagen.mjs",
-    "import": "npm run import:visit-gloppen && npm run import:trivselshagen"
+    "import:ticketco": "node scripts/importer-ticketco.mjs",
+    "import": "npm run import:visit-gloppen && npm run import:trivselshagen && npm run import:ticketco"
   },
   "private": true,
   "packageManager": "npm@11.21.3",

@@ -147,9 +147,29 @@ hentar programmet til Trivselshagen frå [eBillett](https://ebillett.no/trivsels
 
 - **Kinoframsyningane** vert skrivne til [`src/app/data/kino.json`](src/app/data/kino.json), gruppert per film med aldersgrense, lengd, omtale, plakat og billettlenkje. Fila vert skriven heilt på nytt kvar gong, så ikkje rediger henne for hand. Programmet vert vist på **`/kino`**, dag for dag eller film for film (`/kino?vis=filmar`).
 - **Arrangementa** (konsertar, teater, foredrag i Kultursalen og andre salar) vert lagde inn i `aktivitetar.json` med id `trivselshagen-<eBillett-id>` og billettlenkje i `pamelding`. Same reglar som for visit-gloppen-importen: felt du har retta for hand (`kategori`, `stad`, `lokale`, `malgruppe`, `arrangor`, `bedriftId`, `stikkord`) vert tekne vare på, og arrangement som er over eller borte frå eBillett, vert fjerna.
-- Står eit arrangement alt i fila frå ei anna kjelde (same dato og tid, og eit felles ord i tittelen), vert det ikkje lagt inn to gonger. Den gamle oppføringa får berre billettlenkja. Køyr difor dette skriptet etter visit-gloppen-importen, eller køyr begge med `npm run import`.
+- Står eit arrangement alt i fila frå ei anna kjelde (same dato og tid, og eit felles ord i tittelen), vert det ikkje lagt inn to gonger. Den gamle oppføringa får berre billettlenkja. Køyr difor dette skriptet etter visit-gloppen-importen, eller køyr alle med `npm run import`.
 - Middagsshow som vert selde per bord, vert slått saman til eitt arrangement per kveld.
 - Nye salnamn kan leggjast inn i `SALAR` øvst i [`scripts/importer-trivselshagen.mjs`](scripts/importer-trivselshagen.mjs). `-- --prov` viser kva som ville endra seg utan å skrive noko.
+
+### Arrangement på TicketCo
+
+```bash
+npm run import:ticketco
+```
+
+hentar arrangement frå arrangørsidene på TicketCo, t.d. Andredagsfesten til Gloppen Musikkforum. TicketCo har inga felles søk etter stad, så arrangørane står i `ARRANGORAR` øvst i [`scripts/importer-ticketco.mjs`](scripts/importer-ticketco.mjs). Finn du ein ny arrangør i Gloppen, legg til sida hans der. Stader og lokale vert kjende att frå `STADER` i same fil. Arrangement på stader som ikkje står der, vert hoppa over.
+
+- Importerte arrangement har id `ticketco-<namn>` og billettlenkje i `pamelding`. Same reglar som for dei andre importane: felt du har retta for hand vert tekne vare på, og står arrangementet alt i fila frå ei anna kjelde (same dato og eit felles ord i tittelen), får den gamle oppføringa berre billettlenkja.
+- Starttida vert henta frå «Dørene opnar kl. …» i omtalen når det står der, elles frå billetten. Avsnitt om prisar og billettsal vert tekne bort.
+- `-- --prov` viser kva som ville endra seg utan å skrive noko.
+
+### Automatisk import kvar natt
+
+GitHub Actions køyrer `npm run import` kvar natt kl. 03 (04 om sommaren), sjå [`.github/workflows/nattleg-import.yml`](.github/workflows/nattleg-import.yml). Går testane gjennom og noko er endra, vert `aktivitetar.json` og `kino.json` committa og pusha til `main`, og Vercel publiserer sida på nytt. Det krev at Vercel-prosjektet er kopla til GitHub-repoet (Vercel → Settings → Git). Køyr han for hand under **Actions → Nattleg import → Run workflow**.
+
+- Feltrettingar du gjer for hand, vert tekne vare på, men nye arrangement kjem ut utan at nokon ser over dei. Sjå gjerne over commitane frå `github-actions[bot]` av og til.
+- Feilar importen eller testane, vert ingenting pusha, og GitHub sender e-post om at jobben feila.
+- Hugs `git pull` før du endrar dataa lokalt, så du ikkje får konfliktar med den nattlege commiten.
 
 ## Tips for deg
 
@@ -266,7 +286,8 @@ skriv `dist/bedrifter.csv`, `dist/aktivitetar.csv`, `dist/oppslag.csv` og `dist/
 | `npm run eksport:csv`          | Eksporterer bedriftene, aktivitetane, oppslaga og lokala til CSV   |
 | `npm run import:visit-gloppen` | Hentar komande arrangement frå visit-gloppen.no                    |
 | `npm run import:trivselshagen` | Hentar kinoprogrammet og arrangementa i Trivselshagen frå eBillett |
-| `npm run import`               | Køyrer begge importane                                             |
+| `npm run import:ticketco`      | Hentar arrangement frå arrangørsidene på TicketCo                  |
+| `npm run import`               | Køyrer alle tre importane                                          |
 
 ## Publisering
 

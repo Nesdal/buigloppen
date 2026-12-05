@@ -141,6 +141,8 @@ const ARRANGOR = [
   ['Nordfjord Folkemuseum', 'Nordfjord Folkemuseum', undefined],
   ['Holvikejekta', 'Nordfjord Folkemuseum', 'holvikejekta'],
   ['Stallane', 'Stallane på Øyrane', 'stallane-pa-oyrane'],
+  ['Forktap', 'Forktap', 'forktap'],
+  ['Fork Tap', 'Forktap', 'forktap'],
 ];
 
 function kategori(tittel) {

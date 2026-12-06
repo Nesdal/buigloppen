@@ -1,5 +1,50 @@
 [
   {
+    "id": "ny-meny-solvane-matbar-2026-12-03",
+    "bedriftId": "solvane-matbar",
+    "type": "ny-meny",
+    "tittel": "Ny meny på Sølvane Matbar",
+    "tekst": "Sølvane Matbar har fått ny meny. Sjå heile menyen på nettsida deira.",
+    "fra": "2026-12-03",
+    "lenkje": "https://www.solvanematbar.no/onewebmedia/Julemeny%202026.pdf",
+    "kjelde": "https://www.solvanematbar.no/",
+    "automatisk": true
+  },
+  {
+    "id": "ny-meny-gloppen-hotell-2026-11-18",
+    "bedriftId": "gloppen-hotell",
+    "type": "ny-meny",
+    "tittel": "Ny meny på Restaurant Stovene",
+    "tekst": "Restaurant Stovene har fått ny meny. Sjå heile menyen på nettsida deira.",
+    "fra": "2026-11-18",
+    "lenkje": "https://gloppenhotell.no/5-retters-smaksmeny/",
+    "kjelde": "https://gloppenhotell.no/5-retters-smaksmeny/",
+    "automatisk": true
+  },
+  {
+    "id": "ny-meny-forktap-2026-11-11",
+    "bedriftId": "forktap",
+    "type": "ny-meny",
+    "tittel": "Ny meny på Forktap",
+    "tekst": "Forktap har fått ny meny. Sjå heile menyen på nettsida deira.",
+    "fra": "2026-11-11",
+    "lenkje": "https://www.forktapsandane.no/menus",
+    "kjelde": "https://www.forktapsandane.no/menus",
+    "automatisk": true
+  },
+  {
+    "id": "nordfjord-smak-pop-up-2026",
+    "bedriftId": "nordfjord-smak",
+    "type": "sesong",
+    "ikon": "🎄",
+    "tittel": "Pop-up med lokalmat på Sandane",
+    "tekst": "Nordfjord Smak opna pop-up-butikk på Sørstrandsvegen 9 i slutten av november, med over 200 produkt frå 24 lokale produsentar: kjøt, spekemat, julemat, saft, urter og ferdige gåveesker. Open fram mot jul, måndag–fredag 10–18 og laurdag 10–16.",
+    "fra": "2026-12-06",
+    "til": "2026-12-23",
+    "lenkje": "https://nordfjordsmak.no/pop-up-butikkar.php",
+    "kjelde": "https://nordfjordsmak.no/pop-up-butikkar.php"
+  },
+  {
     "id": "apex-reed-nyopna",
     "bedriftId": "apex-reed",
     "type": "nyopna",
@@ -8,26 +53,5 @@
     "fra": "2026-11-24",
     "lenkje": "https://www.apexreed.no",
     "kjelde": "https://www.apexreed.no"
-  },
-  {
-    "id": "gloppen-hotell-ny-meny",
-    "bedriftId": "gloppen-hotell",
-    "type": "ny-meny",
-    "tittel": "Ny meny på Restaurant Stovene",
-    "tekst": "Restaurant Stovene på Gloppen Hotell har fått ny meny, med heimelaga mat av lokale råvarer frå Nordfjord og omegn.",
-    "fra": "2026-11-23",
-    "lenkje": "https://gloppenhotell.no/restaurant-stovene/",
-    "kjelde": "https://gloppenhotell.no/restaurant-stovene/"
-  },
-  {
-    "id": "forktap-juleburger",
-    "bedriftId": "forktap",
-    "type": "spesial",
-    "tittel": "Juleburger med svineribbe",
-    "tekst": "Årets siste menyskifte: svineribbeburger med sylta gulrot, karamellisert løk og ramsløkmajones. I tillegg loaded fries med pulled kylling og BBQ-saus.",
-    "fra": "2026-11-11",
-    "til": "2026-12-31",
-    "lenkje": "https://www.forktapsandane.no/menus",
-    "kjelde": "https://www.facebook.com/p/Forktap-61577711395676/"
   }
 ]

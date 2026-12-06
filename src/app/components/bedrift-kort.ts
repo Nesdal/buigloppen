@@ -18,7 +18,7 @@ import { OppslagService } from '../services/oppslag.service';
           }
         </span>
         @if (nytt(); as o) {
-          <span class="kort-nytt">{{ nyttType()?.ikon }} {{ nyttType()?.namn }}: {{ o.tittel }}</span>
+          <span class="kort-nytt">{{ o.ikon ?? nyttType()?.ikon }} {{ nyttType()?.namn }}: {{ o.tittel }}</span>
         }
         <span class="kort-meta">
           <span class="type type-{{ bedrift().type }}">{{ type() }}</span>

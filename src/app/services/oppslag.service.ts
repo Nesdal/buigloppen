@@ -51,7 +51,7 @@ export function sendInnLenkje(bedriftNamn = ''): string {
   const tittel = `Nytt oppslag${bedriftNamn ? ': ' + bedriftNamn : ''}`;
   const tekst = [
     `Bedrift: ${bedriftNamn}`,
-    'Kva slag: ny meny / spesialitet / tilbod / nyopna / anna nytt',
+    'Kva slag: ny meny / spesialitet / sesong (t.d. julemeny) / tilbod / nyopna / anna nytt',
     'Overskrift: ',
     'Kort tekst (1–3 setningar): ',
     'Vis frå dato: ',

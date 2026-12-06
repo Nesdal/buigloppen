@@ -76,7 +76,7 @@ eksporter('aktivitetar', [
   'sjekka',
 ]);
 
-eksporter('oppslag', ['id', 'bedriftId', 'type', 'tittel', 'tekst', 'fra', 'til', 'lenkje', 'kjelde']);
+eksporter('oppslag', ['id', 'bedriftId', 'type', 'ikon', 'tittel', 'tekst', 'fra', 'til', 'lenkje', 'kjelde']);
 
 eksporter('lokale', [
   'id',

@@ -159,13 +159,27 @@ npm run import:ticketco
 
 hentar arrangement frå arrangørsidene på TicketCo, t.d. Andredagsfesten til Gloppen Musikkforum. TicketCo har inga felles søk etter stad, så arrangørane står i `ARRANGORAR` øvst i [`scripts/importer-ticketco.mjs`](scripts/importer-ticketco.mjs). Finn du ein ny arrangør i Gloppen, legg til sida hans der. Stader og lokale vert kjende att frå `STADER` i same fil. Arrangement på stader som ikkje står der, vert hoppa over.
 
-- Importerte arrangement har id `ticketco-<namn>` og billettlenkje i `pamelding`. Same reglar som for dei andre importane: felt du har retta for hand vert tekne vare på, og står arrangementet alt i fila frå ei anna kjelde (same dato og eit felles ord i tittelen), får den gamle oppføringa berre billettlenkja.
+- Importerte arrangement har id `ticketco-<namn>` og billettlenkje i `pamelding`. Same reglar som for dei andre importane: felt du har retta for hand vert tekne vare på, og står arrangementet alt i fila frå ei anna kjelde (same dato, eit felles ord i tittel eller arrangør, og same tid, same lokale eller to felles ord), får den gamle oppføringa berre billettlenkja. Vanlege ord som «julekonsert» og «kyrkje» tel ikkje.
 - Starttida vert henta frå «Dørene opnar kl. …» i omtalen når det står der, elles frå billetten. Avsnitt om prisar og billettsal vert tekne bort.
+- `-- --prov` viser kva som ville endra seg utan å skrive noko.
+
+### Kalenderen til Gloppen kommune
+
+```bash
+npm run import:kommunekalender
+```
+
+hentar arrangement frå [kalenderen til Gloppen kommune](https://www.gloppen.kommune.no/kalender/): gudstenester, kampar, dugnader, treff på biblioteket og mykje anna som berre står der.
+
+- Kalendersida til kommunen vert lasta frå eit internt API som avviser kall utanfrå, og ho har ingen ICS-feed. Lista over arrangement kjem difor frå den offentlege kalenderfeeden til [Duito](https://duito.net/sted/sandane) for Sandane, som hentar frå kommunekalenderen. For kvart arrangement les skriptet lenkja til kommunesida på Duito-sida, og så arrangør, nettadresse og omtale på kommunesida. Får vi ein eigen feed frå kommunen, er det berre hentinga som må bytast ut.
+- Importerte arrangement har id `kommune-<id hjå kommunen>` og `kjelde` på gloppen.kommune.no. Kino vert hoppa over (det kjem frå Trivselshagen-importen), og det same gjer arrangement som Duito har frå andre kjelder enn kommunen.
+- **Kommunen gjev etter for alle andre kjelder.** Står same arrangementet alt i fila frå visit-gloppen.no, Trivselshagen eller TicketCo (same dato, likt ord i tittel eller arrangør, og same tid, same lokale eller to like ord), vert det ikkje lagt inn. Dei andre importane ser difor bort frå `kommune-`-oppføringar når dei leitar etter duplikat. Køyr denne importen sist (`npm run import` gjer det).
+- Felt du har retta for hand (`kategori`, `stad`, `lokale`, `malgruppe`, `arrangor`, `bedriftId`, `stikkord`), og billettlenkje i `pamelding`, vert tekne vare på. Nye lokale kan leggjast inn i `STADER` øvst i [`scripts/importer-kommunekalender.mjs`](scripts/importer-kommunekalender.mjs). Ukjende lokale hamnar under «Anna stad i Gloppen».
 - `-- --prov` viser kva som ville endra seg utan å skrive noko.
 
 ### Automatisk import kvar natt
 
-GitHub Actions køyrer alle tre importane to gonger om dagen, kl. 03 og kl. 15 (04 og 16 om sommaren), sjå [`.github/workflows/nattleg-import.yml`](.github/workflows/nattleg-import.yml). Går testane gjennom og noko er endra, vert `aktivitetar.json` og `kino.json` committa og pusha til `main`, og Vercel publiserer sida på nytt. Det krev at Vercel-prosjektet er kopla til GitHub-repoet (Vercel → Settings → Git). Køyr han for hand under **Actions → Nattleg import → Run workflow**.
+GitHub Actions køyrer alle fire importane to gonger om dagen, kl. 03 og kl. 15 (04 og 16 om sommaren), sjå [`.github/workflows/nattleg-import.yml`](.github/workflows/nattleg-import.yml). Menyvakta (sjå [Menyvakt](#menyvakt-ny-meny-av-seg-sjølv)) køyrer òg. Går testane gjennom og noko er endra, vert `aktivitetar.json`, `kino.json`, `oppslag.json` og `scripts/menyvakt-tilstand.json` committa og pusha til `main`, og Vercel publiserer sida på nytt. Det krev at Vercel-prosjektet er kopla til GitHub-repoet (Vercel → Settings → Git). Køyr han for hand under **Actions → Nattleg import → Run workflow**.
 
 - Om natta ser visit-gloppen-importen berre etter arrangementssider som er endra siste veka (`--dagar 7`), så ho tek under eitt minutt i staden for fem. Kjende komande arrangement vert alltid henta på nytt. Har importen feila i meir enn ei veke, køyr `npm run import` lokalt for ein full sjekk.
 - Feltrettingar du gjer for hand, vert tekne vare på, men nye arrangement kjem ut utan at nokon ser over dei. Sjå gjerne over commitane frå `github-actions[bot]` av og til.
@@ -223,10 +237,24 @@ Kafear, restaurantar og andre bedrifter kan få vist at dei har noko nytt. Oppsl
 }
 ```
 
-- **`type`** er `ny-meny`, `spesial`, `tilbod`, `nyopna` eller `nyheit` (sjå [`src/app/models/oppslag.ts`](src/app/models/oppslag.ts)).
+- **`type`** er `ny-meny`, `spesial`, `sesong`, `tilbod`, `nyopna` eller `nyheit` (sjå [`src/app/models/oppslag.ts`](src/app/models/oppslag.ts)).
+- **Menyar hos kafear og restaurantar** (kategorien `mat-og-servering`) kjem berre frå [menyvakta](#menyvakt-ny-meny-av-seg-sjølv): «Ny meny på …» med lenkje til menyen. Skriv ikkje eigne meny- eller sesongoppslag for dei, så alle restaurantar følgjer same regel. `npm test` sjekkar det.
+- **`sesong`** er for noko anna enn restaurantmenyar som varer ein periode og er verdt å få med seg sjølv om det ikkje er nytt lenger: ein pop-up-butikk, julesal, krabbesesong … Slike oppslag må ha `til`. Kortet viser «I sesong no» i staden for «Lagt ut …». `til` vert ikkje vist på kortet, så veit du ikkje når det sluttar, set ein fornuftig dato (t.d. 23. desember for noko som varer fram mot jul) som berre styrer når oppslaget forsvinn.
+- **`ikon`** (valfri) byter ut ikonet til typen, t.d. `"🎄"` for ein julesal.
 - Oppslaget vert vist frå og med **`fra`** til og med **`til`**. Utan `til` vert det vist i 30 dagar. Dei første 7 dagane får det eit «Nytt!»-merke.
 - Aktive oppslag vert viste under **Nytt og verdt eit besøk** på framsida, på `/nytt`, øvst på sida til bedrifta og som eit merke på bedriftskortet.
 - Bedrifter sender inn oppslag med lenkja «send det inn her» på bedriftssida eller knappen på `/nytt`. Ho opnar ei ferdig utfylt GitHub-sak som du legg inn i fila.
+
+### Menyvakt: «Ny meny» av seg sjølv
+
+[`scripts/menyvakt.mjs`](scripts/menyvakt.mjs) (`npm run menyvakt`) sjekkar menysidene til nokre kafear og restaurantar, og legg ut eit oppslag når menyen er ny. Det køyrer saman med den nattlege importen.
+
+- Sidene står i lista `SIDER` øvst i skriptet. `start` og `slutt` er tekst som avgrensar menyen på sida, så endringar i botntekst og annonsar ikkje tel. `pdfar: true` er for sider der menyen ligg som PDF (som hos Sølvane Matbar).
+- Teksten frå førre køyring ligg i [`scripts/menyvakt-tilstand.json`](scripts/menyvakt-tilstand.json). Kjem det minst tre nye linjer på menyen, eller ein ny PDF, vert det lagt inn eit oppslag «Ny meny på …» med lenkje til menyen (eller den nye PDF-en). Oppslaget seier ikkje kva som står på menyen.
+- Små endringar, som ein ny pris, gjev ikkje oppslag.
+- Automatiske oppslag er merkte `"automatisk": true`. Kjem det ein ny meny til, vert det gamle automatiske oppslaget for bedrifta bytt ut. Teksten er den same for alle restaurantar og seier ikkje kva som står på menyen.
+- Finn ikkje skriptet `start`-teksten (sida er bygd om), står det ei åtvaring i loggen til jobben, og ingenting vert endra. Juster då `start` og `slutt`.
+- `npm run menyvakt -- --prov` viser kva som er endra utan å skrive noko.
 
 `npm test` sjekkar at `bedriftId` finst, at typen er kjend, og at datoane er gyldige.
 
@@ -289,6 +317,7 @@ skriv `dist/bedrifter.csv`, `dist/aktivitetar.csv`, `dist/oppslag.csv` og `dist/
 | `npm run import:trivselshagen` | Hentar kinoprogrammet og arrangementa i Trivselshagen frå eBillett |
 | `npm run import:ticketco`      | Hentar arrangement frå arrangørsidene på TicketCo                  |
 | `npm run import`               | Køyrer alle tre importane                                          |
+| `npm run menyvakt`             | Ser etter nye menyar og legg ut «Ny meny»-oppslag                  |
 
 ## Publisering
 

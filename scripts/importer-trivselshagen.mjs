@@ -19,6 +19,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { omPris } from './utan-pris.mjs';
 
 const rot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const AKTIVITETAR = resolve(rot, 'src/app/data/aktivitetar.json');
@@ -142,7 +143,8 @@ function lesDetaljside(html) {
     html.match(/<h1>Omtale<\/h1>([\s\S]*?)<\/div>\s*<\/div>/)?.[1] ??
     html.match(/class="panel panel-default synopsis[^"]*">([\s\S]*?)<\/div>\s*<\/div>/)?.[1] ??
     '';
-  const omtale = tilAvsnitt(omtaleHtml).filter((l) => l !== 'Omtale');
+  // Prisar legg vi ikkje inn, sidan dei endrar seg og fort vert feil.
+  const omtale = tilAvsnitt(omtaleHtml).filter((l) => l !== 'Omtale' && !omPris(l));
   const plakat = typeof ev.image === 'string' ? ev.image.replace(/\?.*$/, '?width=300') : undefined;
   return {
     sluttid: typeof ev.endDate === 'string' ? ev.endDate.slice(11, 16) : undefined,
@@ -434,8 +436,11 @@ const andre = eksisterande.filter((a) => !erImportert(a));
 
 const nye = new Map();
 const flettaInn = [];
+// Arrangement frå kommunekalenderen gjev etter for alle andre kjelder: import:kommunekalender
+// fjernar dei sjølv når same arrangement står her. Difor vert dei ikkje rekna som duplikat.
+const andreKjelder = andre.filter((a) => !a.id.startsWith('kommune-'));
 for (const a of henta) {
-  const dup = finnDuplikat(a, andre);
+  const dup = finnDuplikat(a, andreKjelder);
   if (dup) {
     if (!dup.pamelding) {
       dup.pamelding = a.pamelding;

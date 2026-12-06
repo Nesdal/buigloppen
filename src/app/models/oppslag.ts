@@ -27,11 +27,28 @@ export interface Oppslag {
   lenkje?: string;
   /** Kvar opplysningane er henta frå (URL), t.d. bedrifta si Facebook-side. */
   kjelde?: string;
+  /**
+   * Eige ikon i staden for typen sitt, t.d. "🎄" for ein julesal eller "🦀" for krabbesesong.
+   * Valfri.
+   */
+  ikon?: string;
+  /**
+   * true når oppslaget er lagt inn av menyvakta (`npm run menyvakt`) fordi menysida til
+   * bedrifta har endra seg. Neste automatiske oppslag for same bedrift byter det ut.
+   */
+  automatisk?: boolean;
   /** true for oppdikta døme som skal bytast ut med ekte oppslag. */
   eksempel?: boolean;
 }
 
-export type OppslagType = 'ny-meny' | 'spesial' | 'tilbod' | 'nyopna' | 'nyheit';
+/**
+ * `sesong` er for noko som varer ein periode og er verdt å få med seg sjølv om det
+ * ikkje er nytt lenger (pop-up-butikk, julesal, krabbesesong …). Menyar hos kafear og
+ * restaurantar kjem berre frå menyvakta som `ny-meny`, aldri som `sesong`. Slike oppslag må ha
+ * `til`. `til` vert ikkje vist på kortet, så det kan vere ein omtrentleg dato for når
+ * oppslaget skal forsvinne.
+ */
+export type OppslagType = 'ny-meny' | 'spesial' | 'sesong' | 'tilbod' | 'nyopna' | 'nyheit';
 
 export interface OppslagTypeInfo {
   id: OppslagType;
@@ -42,6 +59,7 @@ export interface OppslagTypeInfo {
 export const OPPSLAG_TYPAR: readonly OppslagTypeInfo[] = [
   { id: 'ny-meny', namn: 'Ny meny', ikon: '🍽️' },
   { id: 'spesial', namn: 'Spesialitet', ikon: '⭐' },
+  { id: 'sesong', namn: 'I sesong', ikon: '🍂' },
   { id: 'tilbod', namn: 'Tilbod', ikon: '🏷️' },
   { id: 'nyopna', namn: 'Nyopna', ikon: '🎉' },
   { id: 'nyheit', namn: 'Nytt', ikon: '✨' },

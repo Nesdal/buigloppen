@@ -2,6 +2,9 @@ import { OPPSLAG_TYPAR, Oppslag } from '../models/oppslag';
 import oppslagData from '../data/oppslag.json';
 import bedrifterData from '../data/bedrifter.json';
 import { TING_A_GJERE } from '../data/ting-a-gjere';
+import aktivitetarData from '../data/aktivitetar.json';
+import kinoData from '../data/kino.json';
+import lokaleData from '../data/lokale.json';
 import { aktiveOppslag, erAktivt, erFerskt, leggTilDagar, sisteDag } from './oppslag.service';
 
 const idag = '2026-12-01';
@@ -89,12 +92,26 @@ describe('oppslag.json', () => {
       expect(o.tittel.trim(), kva).not.toBe('');
       expect(o.tekst.trim(), kva).not.toBe('');
       expect(o.fra, kva).toMatch(dato);
+      if (o.type === 'sesong') expect(o.til, `${kva}: sesongoppslag må ha til`).toBeDefined();
       if (o.til) {
         expect(o.til, kva).toMatch(dato);
         expect(o.til >= o.fra, kva).toBe(true);
       }
       for (const url of [o.lenkje, o.kjelde]) if (url) expect(url, kva).toMatch(/^https:\/\//);
     }
+  });
+
+  it('har menyoppslag for kafear og restaurantar berre frå menyvakta', () => {
+    // Same regel for alle: ein restaurant får «Ny meny» når menyvakta ser ny meny, ikkje
+    // handskrivne meny- eller sesongoppslag. Sjå scripts/menyvakt.mjs.
+    const servering = new Set(
+      bedrifterData.filter((b) => b.kategori === 'mat-og-servering').map((b) => b.id),
+    );
+    const handskrivne = oppslag
+      .filter((o) => servering.has(o.bedriftId))
+      .filter((o) => o.type === 'sesong' || (o.type === 'ny-meny' && !o.automatisk))
+      .map((o) => o.id);
+    expect(handskrivne).toEqual([]);
   });
 
   it('har kjelde på alle ekte oppslag', () => {
@@ -109,4 +126,39 @@ describe('ting-a-gjere', () => {
     const bedriftIds = bedrifterData.map((b) => b.id);
     for (const f of TING_A_GJERE) expect(bedriftIds).toContain(f.bedriftId);
   });
+});
+
+describe('prisar', () => {
+  // Prisar skal aldri visast: dei endrar seg og vert fort feil. Importane lukar dei ut med
+  // scripts/utan-pris.mjs, som fangar alt dette mønsteret fangar (og litt til).
+  const pris = /\bkr\.?\s*\d|\d[\d .]*\s*(kr|kroner|nok)\b|\d+\s*,-/i;
+
+  function tekstar(verdi: unknown, sti: string): [string, string][] {
+    if (typeof verdi === 'string') return [[sti, verdi]];
+    if (Array.isArray(verdi)) return verdi.flatMap((v, i) => tekstar(v, `${sti}[${i}]`));
+    if (verdi && typeof verdi === 'object') {
+      return Object.entries(verdi).flatMap(([k, v]) => tekstar(v, `${sti}.${k}`));
+    }
+    return [];
+  }
+
+  const filer: Record<string, unknown> = {
+    'oppslag.json': oppslagData,
+    'bedrifter.json': bedrifterData,
+    'aktivitetar.json': aktivitetarData,
+    'kino.json': kinoData,
+    'lokale.json': lokaleData,
+  };
+
+  for (const [fil, data] of Object.entries(filer)) {
+    it(`står ikkje i ${fil}`, () => {
+      const treff = tekstar(data, fil)
+        .filter(
+          ([sti, t]) =>
+            !/\.(kjelde|nettstad|lenkje|pamelding|plakat|url)$/.test(sti) && pris.test(t),
+        )
+        .map(([sti, t]) => `${sti}: ${t.match(pris)?.[0]}`);
+      expect(treff).toEqual([]);
+    });
+  }
 });

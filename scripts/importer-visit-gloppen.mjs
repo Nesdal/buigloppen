@@ -18,6 +18,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { utanPris } from './utan-pris.mjs';
 
 const rot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FIL = resolve(rot, 'src/app/data/aktivitetar.json');
@@ -191,7 +192,8 @@ function tilAktivitet(e) {
   }
   const lokale = namn in LOKALE ? LOKALE[namn] : namn || null;
   const tittel = ryddTekst(e.title);
-  const kort = ryddTekst(e.description) || tittel;
+  // Prisar legg vi ikkje inn, sidan dei endrar seg og fort vert feil.
+  const kort = utanPris(ryddTekst(e.description)) || tittel;
   const url = DETALJ + e.slug;
 
   const a = { id: e.slug, tittel, type: 'arrangement', kategori: kategori(tittel), stad };

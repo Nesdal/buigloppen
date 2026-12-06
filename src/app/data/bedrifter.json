@@ -559,13 +559,15 @@
       "Tilbehøyr"
     ],
     "adresse": "Firdavegen 12, 6823 Sandane",
+    "telefon": "+47 96 04 30 74",
+    "nettstad": "https://www.skinloco.no/",
     "stikkord": [
       "klede",
       "mote",
       "klesbutikk"
     ],
     "kjelde": "https://www.1881.no/klesbutikk/klesbutikk-vestland/klesbutikk-sandane/skinlo-og-co-as_103759245S1/",
-    "sjekka": "2026-11-23"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "sport-1-chatlet-sandane",
@@ -1357,26 +1359,6 @@
     "sjekka": "2026-11-24"
   },
   {
-    "id": "asiamat-sandane",
-    "namn": "Asiamat Sandane",
-    "type": "butikk",
-    "kategori": "daglegvare",
-    "stad": "Sandane",
-    "kortSkildring": "Daglegvarebutikk med asiatiske matvarer i Nordstrandsvegen på Sandane.",
-    "tilbyr": [
-      "Asiatiske matvarer",
-      "Daglegvarer",
-      "Kolonialvarer"
-    ],
-    "adresse": "Nordstrandsvegen 36, 6823 Sandane",
-    "stikkord": [
-      "asiatisk mat",
-      "matbutikk"
-    ],
-    "kjelde": "https://www.1881.no/dagligvare/dagligvare-vestland/dagligvare-sandane/asiamat-sandane-as_107314649S0/",
-    "sjekka": "2026-11-23"
-  },
-  {
     "id": "bunnpris-sandane",
     "namn": "Bunnpris Sandane",
     "type": "butikk",
@@ -2135,6 +2117,51 @@
     "sjekka": "2026-11-23"
   },
   {
+    "id": "nordfjord-smak",
+    "namn": "Nordfjord Smak",
+    "type": "butikk",
+    "kategori": "lokalmat",
+    "stad": "Sandane",
+    "kortSkildring": "Samvirke for lokalmatprodusentar i heile Nordfjord. Fram mot jul har dei pop-up-butikk i den tidlegare Asiamat-butikken på Sandane.",
+    "skildring": "Nordfjord Smak samlar lokalmatprodusentar frå heile Nordfjord under eitt felles merke. Fram mot jul 2026 har samvirket pop-up-butikkar i Stryn og på Sandane, med over 200 lokale produkt frå 24 produsentar. Kvar dag står ein av produsentane i butikken. Det er òg mogleg å bestille firmagåver.",
+    "tilbyr": [
+      "Kjøt, spekemat og julemat",
+      "Egg, saft, most og sylte",
+      "Urter og te",
+      "Ferdige gåveesker til jul",
+      "Skinn",
+      "Firmagåver"
+    ],
+    "praktisk": [
+      "Ekstra opent: Torsdag 10. desember kveldsope 10–22 og søndag 20. desember 13–17."
+    ],
+    "adresse": "Sørstrandsvegen 9, 6823 Sandane",
+    "nettstad": "https://nordfjordsmak.no",
+    "opningstider": "Måndag–fredag 10–18, laurdag 10–16 (pop-up fram mot jul)",
+    "stikkord": [
+      "pop-up",
+      "lokalmat",
+      "julegåver",
+      "gåveeske",
+      "spekemat",
+      "julemat",
+      "samvirke"
+    ],
+    "lokalmat": [
+      "kjot",
+      "egg",
+      "drikke",
+      "anna"
+    ],
+    "sal": [
+      "butikk"
+    ],
+    "kjopTekst": "Pop-up-butikken på Sørstrandsvegen 9 er open fram mot jul. Nordfjord Smak har òg pop-up i Stryn, på Rognhaugen 13 ved Bunnpris.",
+    "sesong": "Pop-up-butikk fram mot jul 2026",
+    "kjelde": "https://nordfjordsmak.no/pop-up-butikkar.php",
+    "sjekka": "2026-12-06"
+  },
+  {
     "id": "paldtun",
     "namn": "Påldtun",
     "type": "butikk",
@@ -2266,6 +2293,95 @@
     "kjopTekst": "Eple og eplemost i det sjølvbetente utsalet på garden. Mosten får du òg kjøpt på Gloppen Hotell, Lauget Kaffibar og i gardsutsalet på Kvitfella.",
     "kjelde": "https://www.visit-gloppen.no/tystad-fruktgard",
     "sjekka": "2026-11-23"
+  },
+  {
+    "id": "sarheim-gard",
+    "namn": "Sårheim Gard",
+    "type": "bedrift",
+    "kategori": "lokalmat",
+    "stad": "Breim",
+    "kortSkildring": "Gard i Breim med høglandsfe. Kjøtet frå garden vert selt i gardsutsalet på Kvitfella.",
+    "tilbyr": [
+      "Kjøt av høglandsfe"
+    ],
+    "telefon": "+47 995 24 239",
+    "epost": "odd.sonja@hotmail.com",
+    "nettstad": "https://www.facebook.com/p/S%C3%A5rheim-Gard-100086543396468/",
+    "stikkord": [
+      "høglandsfe",
+      "storfe",
+      "kjøt",
+      "Nordfjord Smak"
+    ],
+    "lokalmat": [
+      "kjot"
+    ],
+    "sal": [
+      "butikk"
+    ],
+    "kjopTekst": "Kjøtet frå Sårheim Gard får du kjøpt i det sjølvbetente gardsutsalet på Kvitfella på Sørstranda.",
+    "kjelde": "https://nordfjordsmak.no/medlem.php?id=27",
+    "sjekka": "2026-12-06"
+  },
+  {
+    "id": "spaelsauen",
+    "namn": "Spælsauen",
+    "type": "bedrift",
+    "kategori": "lokalmat",
+    "stad": "Sørstranda",
+    "kortSkildring": "Gard på Sørstranda med gammalnorsk spælsau. Sel kjøt, skinn, garn og gjødselpellets frå sauene.",
+    "tilbyr": [
+      "Kjøt av spælsau",
+      "Saueskinn",
+      "Garn",
+      "Gjødselpellets"
+    ],
+    "adresse": "Øvre Sørstranda 237, 6823 Sandane",
+    "telefon": "+47 483 65 301",
+    "epost": "bjornarlovland89@hotmail.com",
+    "nettstad": "https://www.facebook.com/p/Sp%C3%A6lsauen-61580397254497/",
+    "stikkord": [
+      "spælsau",
+      "sau",
+      "lam",
+      "skinn",
+      "garn",
+      "ull",
+      "Nordfjord Smak"
+    ],
+    "lokalmat": [
+      "kjot"
+    ],
+    "sal": [
+      "bestilling"
+    ],
+    "kjopTekst": "Ta kontakt på telefon, e-post eller Facebook for å bestille.",
+    "kjelde": "https://nordfjordsmak.no/medlem.php?id=29",
+    "sjekka": "2026-12-06"
+  },
+  {
+    "id": "gunnar-atle-vereide",
+    "namn": "Gunnar Atle Vereide",
+    "type": "bedrift",
+    "kategori": "lokalmat",
+    "stad": "Nordstranda",
+    "kortSkildring": "Gard på Nordstranda som dyrkar korn. Medlem i Nordfjord Smak.",
+    "tilbyr": [
+      "Korn"
+    ],
+    "adresse": "Øvre Nordstranda 404, 6823 Sandane",
+    "telefon": "+47 472 75 991",
+    "epost": "gunnaratle.vereide@enivest.net",
+    "stikkord": [
+      "korn",
+      "gard",
+      "Nordfjord Smak"
+    ],
+    "lokalmat": [
+      "anna"
+    ],
+    "kjelde": "https://nordfjordsmak.no/medlem.php?id=31",
+    "sjekka": "2026-12-06"
   },
   {
     "id": "bakar-jon",
@@ -2564,6 +2680,44 @@
     "sjekka": "2026-11-24"
   },
   {
+    "id": "bua-gloppen",
+    "namn": "BUA Gloppen",
+    "type": "bedrift",
+    "kategori": "opplevingar",
+    "ekstraKategoriar": [
+      "tenester"
+    ],
+    "stad": "Sandane",
+    "kortSkildring": "Sjølvbetent utlån av utstyr til sport og friluftsliv i Gotavegen på Sandane. Du lånar gratis med BUA-appen.",
+    "skildring": "BUA er ei landsdekkjande ordning for gratis utlån av utstyr til aktivitet og friluftsliv. Heile utstyrslista for Gloppen finn du på bua.no og i BUA-appen.",
+    "tilbyr": [
+      "Gratis lån av utstyr til sport og friluftsliv",
+      "Sjølvbetent utlån med BUA-appen"
+    ],
+    "praktisk": [
+      "Låneprofil: Lag låneprofil med Vipps i BUA-appen. Du må vere over 18 år. Barn og unge kan låne når ein vaksen står ansvarleg for lånet.",
+      "Sjølvbetening: Du låser opp og registrerer utstyret du lånar i BUA-appen.",
+      "Lånetid: Vanleg lånetid hos BUA er ei veke. Lever utstyret tilbake same stad som du henta det, innan avtalt tid.",
+      "Skade: Meld frå til BUA med ein gong om noko vert øydelagt."
+    ],
+    "adresse": "Gotavegen 14, 6823 Sandane",
+    "telefon": "+47 908 19 643",
+    "nettstad": "https://bua.no/finn-bua/bua-gloppen-selvbetjening",
+    "opningstider": "Tysdag og onsdag 16–21, torsdag–sundag 12–17",
+    "stikkord": [
+      "BUA",
+      "utlån",
+      "lån",
+      "utstyr",
+      "friluftsliv",
+      "sport",
+      "gratis",
+      "sjølvbetent"
+    ],
+    "kjelde": "https://bua.no/finn-bua/bua-gloppen-selvbetjening",
+    "sjekka": "2026-12-06"
+  },
+  {
     "id": "myklebust-gard",
     "namn": "Myklebust Gard",
     "type": "bedrift",
@@ -2793,8 +2947,8 @@
     ],
     "praktisk": [
       "Sesong: Museet er stengt frå 1. oktober til 1. mai.",
-      "Billett: Vaksne 140 kr, honnør og studentar 110 kr, born under 18 gratis.",
-      "Grupper utanom sesong: Kan avtalast med museet. Frå 1800 kr kvardagar kl. 11–16, frå 2775 kr andre tider.",
+      "Billett: Born under 18 går gratis.",
+      "Grupper utanom sesong: Kan avtalast med museet.",
       "Tilgjenge: Bygget er universelt utforma, og det er HC-parkering ved inngangen."
     ],
     "adresse": "Utstillingsplassen 2, 6823 Sandane",
@@ -4369,5 +4523,63 @@
     ],
     "kjelde": "https://virksomhet.brreg.no/nb/oppslag/enheter/930332151",
     "sjekka": "2026-11-24"
+  },
+  {
+    "id": "pocketid",
+    "namn": "PocketID AS",
+    "type": "bedrift",
+    "kategori": "tenester",
+    "stad": "Breim",
+    "kortSkildring": "Programvareselskap på Reed som lagar appen PocketID, med digitalt skulebevis, mobile nøklar, skuleskyss og bibliotekkort for elevar.",
+    "skildring": "PocketID vart starta i 2014 og samlar skulebevis, mobile nøklar, skuleskyss, bibliotekkort og samtykke i éin app. Skular og fylkeskommunar styrer tenestene frå ein eigen admin-portal. Over 180 000 elevar ved meir enn 300 skular og fylkeskommunar brukar appen kvart år.",
+    "tilbyr": [
+      "Digitalt skulebevis",
+      "Mobile nøklar og adgangskontroll",
+      "Digitalt skyssbevis",
+      "Bibliotekkort i appen",
+      "Samtykkehandtering",
+      "Admin-portal for skular og fylkeskommunar"
+    ],
+    "adresse": "Reed, 6827 Breim",
+    "epost": "post@pocketid.no",
+    "nettstad": "https://pocketid.no",
+    "stikkord": [
+      "app",
+      "programvare",
+      "IT",
+      "skulebevis",
+      "elevbevis",
+      "studentbevis",
+      "Pocket ID"
+    ],
+    "kjelde": "https://pocketid.no",
+    "sjekka": "2026-12-06"
+  },
+  {
+    "id": "fortloq",
+    "namn": "FORTLOQ AS",
+    "type": "bedrift",
+    "kategori": "tenester",
+    "stad": "Breim",
+    "kortSkildring": "Programvareselskap i Breim som utviklar programvare for fysisk sikkerheit og adgangskontroll.",
+    "skildring": "FORTLOQ lagar bransjetilpassa programvare som vert integrert mot eksisterande adgangskontrollsystem, retta mot næringseigedom og kritisk infrastruktur som hamner, datasenter og nettselskap. Selskapet er søsterselskap av PocketID.",
+    "tilbyr": [
+      "Programvare for fysisk sikkerheit",
+      "Integrasjon mot eksisterande adgangskontrollsystem",
+      "Bransjetilpassa løysingar for hamner og kritisk infrastruktur"
+    ],
+    "adresse": "Hetlebakkane 1, 6827 Breim",
+    "telefon": "+47 958 78 706",
+    "epost": "sindre@fortloq.com",
+    "nettstad": "https://www.fortloq.no",
+    "stikkord": [
+      "programvare",
+      "IT",
+      "adgangskontroll",
+      "sikkerheit",
+      "Fortloq"
+    ],
+    "kjelde": "https://www.fortloq.no",
+    "sjekka": "2026-12-06"
   }
 ]

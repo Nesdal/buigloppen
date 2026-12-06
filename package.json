@@ -11,7 +11,9 @@
     "import:visit-gloppen": "node scripts/importer-visit-gloppen.mjs",
     "import:trivselshagen": "node scripts/importer-trivselshagen.mjs",
     "import:ticketco": "node scripts/importer-ticketco.mjs",
-    "import": "npm run import:visit-gloppen && npm run import:trivselshagen && npm run import:ticketco"
+    "import:kommunekalender": "node scripts/importer-kommunekalender.mjs",
+    "menyvakt": "node scripts/menyvakt.mjs",
+    "import": "npm run import:visit-gloppen && npm run import:trivselshagen && npm run import:ticketco && npm run import:kommunekalender"
   },
   "private": true,
   "packageManager": "npm@11.21.3",

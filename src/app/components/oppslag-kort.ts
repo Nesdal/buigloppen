@@ -15,7 +15,7 @@ import { erFerskt, kortDato } from '../services/oppslag.service';
   template: `
     <article class="oppslag" [class.oppslag-ferskt]="ferskt()">
       <p class="oppslag-topp">
-        <span class="oppslag-type">{{ type().ikon }} {{ type().namn }}</span>
+        <span class="oppslag-type">{{ oppslag().ikon ?? type().ikon }} {{ type().namn }}</span>
         @if (ferskt()) {
           <span class="merke merke-nytt">Nytt!</span>
         }
@@ -31,9 +31,14 @@ import { erFerskt, kortDato } from '../services/oppslag.service';
       }
       <p class="oppslag-tekst">{{ oppslag().tekst }}</p>
       <p class="oppslag-dato">
-        Lagt ut {{ fra() }}
-        @if (oppslag().til) {
-          · gjeld til {{ til() }}
+        @if (oppslag().type === 'sesong') {
+          <!-- til er berre når oppslaget skal forsvinne, ofte ei gjetting, så vi viser ho ikkje. -->
+          I sesong no
+        } @else {
+          Lagt ut {{ fra() }}
+          @if (oppslag().til) {
+            · gjeld til {{ til() }}
+          }
         }
         @if (oppslag().lenkje; as lenkje) {
           · <a [href]="lenkje" target="_blank" rel="noopener">Les meir</a>

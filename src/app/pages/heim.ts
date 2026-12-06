@@ -4,6 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { KATEGORIAR } from '../models/bedrift';
 import { OppslagKort } from '../components/oppslag-kort';
+import { Karusell } from '../components/karusell';
 import { TING_A_GJERE } from '../data/ting-a-gjere';
 import { AktivitetService, isoDato } from '../services/aktivitet.service';
 import { BedriftService } from '../services/bedrift.service';
@@ -17,7 +18,7 @@ import { harSalskanal } from '../models/lokalmat';
   selector: 'app-heim',
   // Innhaldet avheng av dagens dato, så det vert teikna på nytt i nettlesaren.
   host: { ngSkipHydration: 'true' },
-  imports: [FormsModule, RouterLink, AktivitetKort, OppslagKort],
+  imports: [FormsModule, RouterLink, AktivitetKort, OppslagKort, Karusell],
   template: `
     <section class="hero">
       <div class="innhald">
@@ -86,11 +87,11 @@ import { harSalskanal } from '../models/lokalmat';
           Ny meny, ein spesialitet eller noko anna som er verdt å få med seg hos kafear,
           restaurantar og andre bedrifter.
         </p>
-        <ul class="kort-liste">
+        <app-karusell etikett="Nytt og verdt eit besøk" berreMobil>
           @for (o of oppslag; track o.id) {
             <li><app-oppslag-kort [oppslag]="o" /></li>
           }
-        </ul>
+        </app-karusell>
       </section>
     }
 
@@ -214,7 +215,8 @@ export class Heim {
   private readonly oppslagService = inject(OppslagService);
 
   protected readonly neste = inject(AktivitetService).neste(3);
-  protected readonly oppslag = this.oppslagService.aktive().slice(0, 4);
+  // To rader på datamaskin. Resten finst på /nytt.
+  protected readonly oppslag = this.oppslagService.aktive().slice(0, 6);
 
   private readonly nesteFilm = inject(KinoService).neste();
   protected readonly framhevingar = TING_A_GJERE.map((f) => ({

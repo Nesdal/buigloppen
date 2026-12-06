@@ -38,4 +38,10 @@ export const TING_A_GJERE: readonly Framheving[] = [
     overskrift: 'Biblioteket',
     tekst: 'Lån bøker og film gratis. Med meirope bibliotek kjem du inn kvar dag 07–23.',
   },
+  {
+    bedriftId: 'bua-gloppen',
+    ikon: '🎒',
+    overskrift: 'Lån utstyr på BUA',
+    tekst: 'Lån utstyr til sport og friluftsliv gratis. Sjølvbetent med BUA-appen.',
+  },
 ];

@@ -1089,6 +1089,128 @@ button,
   color: var(--tekst-svak);
 }
 
+/* Karusell: éi rad med kort som ein kan sveipe eller bla i */
+
+.karusell {
+  position: relative;
+}
+
+.karusell-spor {
+  list-style: none;
+  margin: 0;
+  /* Plass til skuggen på korta, som elles vert kutta av overflow. */
+  padding: 0.25rem 0.25rem 0.75rem;
+  margin-inline: -0.25rem;
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.25rem;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  > li {
+    /* Tre kort i breidda på store skjermar, og ein bit av det neste på mobil. */
+    flex: 0 0 calc((100% - 2rem) / 3);
+    scroll-snap-align: start;
+
+    @media (max-width: 40rem) {
+      flex-basis: 85%;
+    }
+  }
+
+  /* Komponenten (t.d. app-oppslag-kort) fyller heile høgda, så korta i ei rad vert like høge. */
+  > li > * {
+    display: block;
+    height: 100%;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--fjord);
+    outline-offset: 2px;
+    border-radius: var(--radius);
+  }
+}
+
+/* «Berre mobil»: sveip på smale skjermar, rutenett elles (sjå Karusell.berreMobil). */
+@media (min-width: 40.0625rem) {
+  .karusell-berre-mobil .karusell-spor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    overflow: visible;
+    scroll-snap-type: none;
+    padding: 0;
+    margin-inline: 0;
+
+    > li {
+      flex: none;
+    }
+  }
+}
+
+@media (min-width: 56rem) {
+  .karusell-berre-mobil .karusell-spor {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* På framsida vert teksten korta ned, så radene held seg låge. Heile teksten står på /nytt. */
+.karusell-berre-mobil .oppslag .oppslag-tekst {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  /* Reserve om line-clamp ikkje verkar: tre linjer à 1.6 i linjehøgd. */
+  max-height: 4.8em;
+}
+
+.karusell-knapp {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  padding: 0 0 0.2rem;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--fjord-mork);
+  background: var(--flate);
+  border: 1px solid var(--kant);
+  border-radius: 999px;
+  box-shadow: var(--skugge-loft);
+  cursor: pointer;
+  transition: opacity 0.15s;
+
+  &:disabled {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  &:hover {
+    background: var(--fjord-lys);
+  }
+
+  @media (max-width: 40rem) {
+    /* Sveip på mobil; knappane tek berre plass. */
+    display: none;
+  }
+}
+
+.karusell-forrige {
+  left: -1.25rem;
+}
+
+.karusell-neste {
+  right: -1.25rem;
+}
+
 .oppslag-liste {
   list-style: none;
   padding: 0;

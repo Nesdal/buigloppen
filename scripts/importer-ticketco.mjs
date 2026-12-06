@@ -17,6 +17,8 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+// Prisar legg vi ikkje inn, sidan dei endrar seg og fort vert feil.
+import { omPris } from './utan-pris.mjs';
 
 const rot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const AKTIVITETAR = resolve(rot, 'src/app/data/aktivitetar.json');
@@ -26,6 +28,7 @@ const PAUSE_MS = 300;
 const ARRANGORAR = [
   { namn: 'Gloppen Musikkforum', side: 'https://glopperock.ticketco.events/no/nb/m' },
   { namn: 'Norsk Countrytreff', side: 'https://norskcountrytreff.ticketco.shop/' },
+  { namn: 'Ose Kammerspel', side: 'https://osekammerspel.ticketco.events/no/nb/m' },
 ];
 
 // Første treff i namnet på staden avgjer lokale og stad. Rekkjefølgja tel.
@@ -35,6 +38,7 @@ const STADER = [
   ['Trivselshagen', 'Trivselshagen kultursal', 'Sandane'],
   ['Gloppen Hotell', 'Gloppen Hotell', 'Sandane'],
   ['Råd', 'Råd', 'Breim'],
+  ['Ljosborg', 'Ljosborgstova, Nordfjord folkehøgskule', 'Sandane'],
   ['Sandane', null, 'Sandane'],
   ['Byrkjelo', null, 'Byrkjelo'],
   ['Breim', null, 'Breim'],
@@ -108,9 +112,6 @@ function tilAvsnitt(html) {
     .map((l) => l.replace(/\s+/g, ' ').trim())
     .filter(Boolean);
 }
-
-/** Prisar legg vi ikkje inn, sidan dei endrar seg og fort vert feil. */
-const omPris = (l) => /\bkr\.?\s*\d|\d+\s*,-|\bpris|early bird|billettsal/i.test(l);
 
 /** «ANDREDAGSFEST 2026 i GIMLE» → «Andredagsfest 2026 i Gimle». Korte forkortingar (DJ) står. */
 const ryddTittel = (t) =>
@@ -269,24 +270,43 @@ const vert = (url) => {
 const erImportert = (a) => /\.ticketco\.(events|shop)$/.test(vert(a.kjelde));
 const erKomande = (a) => (a.sluttdato ?? a.dato ?? '') >= idag;
 
+// Ord som er for vanlege til å seie at to titlar er same arrangement. Utan denne lista vart
+// «Julekonsert - Sølvane Gard og Ose Kammerspel» rekna som same konsert som «Julekonsert i
+// Breim kyrkje» same kvelden.
+const VANLEGE = new Set([
+  'sandane',
+  'gloppen',
+  'kyrkje',
+  'trivselshagen',
+  'konsert',
+  'julekonsert',
+]);
 const ord = (t) =>
-  new Set(
-    t
-      .toLowerCase()
-      .split(/[^a-zæøå0-9]+/)
-      .filter((o) => o.length >= 5),
-  );
+  (t ?? '')
+    .toLowerCase()
+    .split(/[^a-zæøå0-9]+/)
+    .filter((o) => o.length >= 5 && !VANLEGE.has(o));
+
+/** «andredagsfest» og «andredagsfesten» er same ord. */
+const likeOrd = (x, y) => x === y || x.startsWith(y) || y.startsWith(x);
 
 /**
- * Same arrangement frå ei anna kjelde: same dato og minst eitt felles ord i tittelen.
- * Klokkeslettet vert ikkje samanlikna, sidan TicketCo og omtalen ofte har ulik tid.
+ * Same arrangement frå ei anna kjelde: same dato, minst eitt felles ord i tittel eller
+ * arrangør, og anten same starttid, same lokale eller to felles ord. TicketCo og omtalen har
+ * ofte ulik tid (dørene opnar og konserten byrjar), difor er lokale eller fleire ord nok.
  */
 function finnDuplikat(a, andre) {
-  const mine = ord(a.tittel);
-  return andre.find(
-    (b) =>
-      b.type === 'arrangement' && b.dato === a.dato && [...ord(b.tittel)].some((o) => mine.has(o)),
-  );
+  const mine = ord(`${a.tittel} ${a.arrangor ?? ''}`);
+  const norm = (t) => (t ?? '').toLowerCase().replace(/[^a-zæøå0-9]+/g, '');
+  return andre.find((b) => {
+    if (b.type !== 'arrangement' || b.dato !== a.dato) return false;
+    const deira = [...new Set(ord(`${b.tittel} ${b.arrangor ?? ''}`))];
+    const felles = deira.filter((o) => mine.some((m) => likeOrd(m, o))).length;
+    if (!felles) return false;
+    const sameTid = !a.starttid || !b.starttid || a.starttid === b.starttid;
+    const sameLokale = a.lokale && b.lokale && norm(a.lokale) === norm(b.lokale);
+    return sameTid || sameLokale || felles >= 2;
+  });
 }
 
 async function skrivJson(fil, data) {
@@ -323,10 +343,13 @@ const eksisterande = JSON.parse(readFileSync(AKTIVITETAR, 'utf8'));
 const gamle = new Map(eksisterande.filter(erImportert).map((a) => [a.id, a]));
 const andre = eksisterande.filter((a) => !erImportert(a));
 
+// Arrangement frå kommunekalenderen gjev etter for alle andre kjelder: import:kommunekalender
+// fjernar dei sjølv når same arrangement står her. Difor vert dei ikkje rekna som duplikat.
+const andreKjelder = andre.filter((a) => !a.id.startsWith('kommune-'));
 const nye = new Map();
 const flettaInn = [];
 for (const a of henta) {
-  const dup = finnDuplikat(a, andre);
+  const dup = finnDuplikat(a, andreKjelder);
   if (dup) {
     if (!dup.pamelding) {
       dup.pamelding = a.pamelding;

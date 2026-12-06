@@ -3,6 +3,7 @@ import { Router, RouterLink } from '@angular/router';
 import { AktivitetKort } from '../components/aktivitet-kort';
 import { MALGRUPPER, Malgruppe } from '../models/aktivitet';
 import { AktivitetService } from '../services/aktivitet.service';
+import { KONTAKTPERSON } from '../kontakt';
 
 /**
  * Tips for deg: skriv inn alder og få lag, nettverk og arrangement som passar.
@@ -87,12 +88,9 @@ import { AktivitetService } from '../services/aktivitet.service';
         <div class="boks tips">
           <h2>Veit du om noko for {{ gruppeTekst() }}?</h2>
           <p>
-            Lag, foreiningar og nettverk som manglar her, legg vi gjerne inn. Send oss namn, kven
-            det er for og korleis ein blir med.
+            Lag, foreiningar og nettverk som manglar her, legg vi gjerne inn. Ta kontakt med
+            {{ kontakt }} og fortel kva det er, kven det er for og korleis ein blir med.
           </p>
-          <a class="knapp" [href]="tipsLenkje" target="_blank" rel="noopener"
-            >Tips oss om ein aktivitet</a
-          >
         </div>
       } @else {
         <ul class="brikker alder-snarvegar">
@@ -115,8 +113,7 @@ export class ForDeg {
   // Kjem frå query-parameteren via withComponentInputBinding().
   readonly alder = input<string>();
 
-  protected readonly tipsLenkje =
-    'https://github.com/Nesdal/buigloppen/issues/new?title=' + encodeURIComponent('Ny aktivitet: ');
+  protected readonly kontakt = KONTAKTPERSON;
 
   /** Døme-aldrar for den som ikkje vil skrive. */
   protected readonly snarvegar = [

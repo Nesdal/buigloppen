@@ -1,6 +1,7 @@
 import { Component, computed, effect, inject, input } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { AktivitetKort } from '../components/aktivitet-kort';
+import { LeggUtArrangement } from '../components/legg-ut-arrangement';
 import { AKTIVITET_KATEGORIAR, MALGRUPPER, erKamp } from '../models/aktivitet';
 import { STADER } from '../models/bedrift';
 import { AktivitetService, grupperPerManad } from '../services/aktivitet.service';
@@ -21,7 +22,7 @@ type Endring = {
   selector: 'app-aktivitetar',
   // Innhaldet avheng av dagens dato, så det vert teikna på nytt i nettlesaren.
   host: { ngSkipHydration: 'true' },
-  imports: [AktivitetKort, RouterLink],
+  imports: [AktivitetKort, LeggUtArrangement, RouterLink],
   template: `
     <div class="innhald seksjon">
       <h1>Kva skjer i Gloppen?</h1>
@@ -113,13 +114,7 @@ type Endring = {
 
       <div class="boks tips">
         <h2>Manglar det noko?</h2>
-        <p>
-          Skal laget, foreininga eller bedrifta di ha noko på gang? Send oss tittel, dato, stad og
-          ei kort skildring, så legg vi det inn.
-        </p>
-        <a class="knapp" [href]="tipsLenkje" target="_blank" rel="noopener"
-          >Tips oss om ein aktivitet</a
-        >
+        <p>Skal laget, foreininga eller bedrifta di ha noko på gang? <app-legg-ut-arrangement /></p>
       </div>
     </div>
   `,
@@ -139,8 +134,6 @@ export class Aktivitetar {
   protected readonly kategoriar = AKTIVITET_KATEGORIAR;
   protected readonly stader = STADER;
   protected readonly malgrupper = MALGRUPPER;
-  protected readonly tipsLenkje =
-    'https://github.com/Nesdal/buigloppen/issues/new?title=' + encodeURIComponent('Ny aktivitet: ');
 
   constructor() {
     effect(() => {

@@ -215,7 +215,7 @@ Sida **Lokalmat** (`/lokalmat`) viser gardar og produsentar i Gloppen og kvar ei
 - Bruk kategorien **`lokalmat`** («Lokalmat og gardsutsal») for bedrifter der mat er hovudsaka. Kafear og bakeri som òg sel lokalmat, står i sin vanlege kategori med `lokalmat`-feltet.
 - Verdiane står i [`src/app/models/lokalmat.ts`](src/app/models/lokalmat.ts).
 - **Marknader og REKO-ring:** aktivitetar i `aktivitetar.json` med stikkordet `lokalmat`, eller marknader som ein lokalmatprodusent står bak (`bedriftId`), vert viste nedst på lokalmatsida. Legg t.d. inn REKO-ringen som ein fast aktivitet.
-- Produsentar melder seg på med knappen «Meld deg på» på sida. Han opnar ei ferdig utfylt GitHub-sak.
+- Produsentar som vil vere med, tek kontakt med Stian Nesdal (sjå [`src/app/kontakt.ts`](src/app/kontakt.ts)).
 
 `npm test` sjekkar at matslag og salskanalar er kjende, og at alle i kategorien `lokalmat` har `lokalmat`-feltet.
 
@@ -243,7 +243,7 @@ Kafear, restaurantar og andre bedrifter kan få vist at dei har noko nytt. Oppsl
 - **`ikon`** (valfri) byter ut ikonet til typen, t.d. `"🎄"` for ein julesal.
 - Oppslaget vert vist frå og med **`fra`** til og med **`til`**. Utan `til` vert det vist i 30 dagar. Dei første 7 dagane får det eit «Nytt!»-merke.
 - Aktive oppslag vert viste under **Nytt og verdt eit besøk** på framsida, på `/nytt`, øvst på sida til bedrifta og som eit merke på bedriftskortet.
-- Bedrifter sender inn oppslag med lenkja «send det inn her» på bedriftssida eller knappen på `/nytt`. Ho opnar ei ferdig utfylt GitHub-sak som du legg inn i fila.
+- Bedrifter som vil ha ut eit oppslag, tek kontakt med Stian Nesdal (står på bedriftssida og på `/nytt`), og du legg det inn i fila.
 
 ### Menyvakt: «Ny meny» av seg sjølv
 
@@ -291,7 +291,7 @@ Sida **Lokale** (`/lokale`) viser grendehus, samfunnshus, kulturhus og selskapsl
 - **Prisar** legg vi ikkje inn, sidan dei endrar seg og fort vert feil.
 - **`kontakt`**: bruk helst ei rolle, felles e-post eller bookinglenkje. Namn og telefonnummer til privatpersonar skal berre med når grendalaget sjølv har publisert dei for utleige.
 - **`bedriftId`** kan peike til ei bedrift i `bedrifter.json`, t.d. eit hotell, og gjer utleigaren til ei lenkje.
-- Utleigarar melder inn lokale med knappen «Meld inn lokale» på sida. Han opnar ei ferdig utfylt GitHub-sak.
+- Utleigarar som vil ha med lokalet sitt, tek kontakt med Stian Nesdal.
 
 `npm test` sjekkar at id-ane er unike, at slag, stader og fasilitetar er kjende, og at alle har kjelde og dato.
 
@@ -307,17 +307,17 @@ skriv `dist/bedrifter.csv`, `dist/aktivitetar.csv`, `dist/oppslag.csv` og `dist/
 
 ## Kommandoar
 
-| Kommando                       | Kva han gjer                                                       |
-| ------------------------------ | ------------------------------------------------------------------ |
-| `npm start`                    | Utviklingsserver på port 4200                                      |
+| Kommando                       | Kva han gjer                                                                                     |
+| ------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `npm start`                    | Utviklingsserver på port 4200                                                                    |
 | `npm run build`                | Produksjonsbygg med førehandsrendra sider, sitemap.xml og robots.txt i `dist/buigloppen/browser` |
-| `npm test`                     | Einingstestar (Vitest)                                             |
-| `npm run eksport:csv`          | Eksporterer bedriftene, aktivitetane, oppslaga og lokala til CSV   |
-| `npm run import:visit-gloppen` | Hentar komande arrangement frå visit-gloppen.no                    |
-| `npm run import:trivselshagen` | Hentar kinoprogrammet og arrangementa i Trivselshagen frå eBillett |
-| `npm run import:ticketco`      | Hentar arrangement frå arrangørsidene på TicketCo                  |
-| `npm run import`               | Køyrer alle tre importane                                          |
-| `npm run menyvakt`             | Ser etter nye menyar og legg ut «Ny meny»-oppslag                  |
+| `npm test`                     | Einingstestar (Vitest)                                                                           |
+| `npm run eksport:csv`          | Eksporterer bedriftene, aktivitetane, oppslaga og lokala til CSV                                 |
+| `npm run import:visit-gloppen` | Hentar komande arrangement frå visit-gloppen.no                                                  |
+| `npm run import:trivselshagen` | Hentar kinoprogrammet og arrangementa i Trivselshagen frå eBillett                               |
+| `npm run import:ticketco`      | Hentar arrangement frå arrangørsidene på TicketCo                                                |
+| `npm run import`               | Køyrer alle tre importane                                                                        |
+| `npm run menyvakt`             | Ser etter nye menyar og legg ut «Ny meny»-oppslag                                                |
 
 ## Publisering
 

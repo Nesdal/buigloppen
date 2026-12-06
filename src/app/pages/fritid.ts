@@ -11,6 +11,7 @@ import {
 import { STADER } from '../models/bedrift';
 import { AktivitetService, grener } from '../services/aktivitet.service';
 import { normaliser } from '../services/bedrift.service';
+import { KONTAKTPERSON } from '../kontakt';
 
 type Endring = {
   sok?: string;
@@ -173,10 +174,10 @@ const KATEGORI_REKKJEFOLGJE: readonly AktivitetKategoriId[] = [
       <div class="boks tips">
         <h2>Manglar laget ditt?</h2>
         <p>
-          Driv du eit lag, ein klubb eller ei gruppe som møtest fast? Send oss namnet, kva de driv
-          med, kvar og når de møtest og kven det er for, så legg vi det inn.
+          Driv du eit lag, ein klubb eller ei gruppe som møtest fast? Ta kontakt med
+          {{ kontakt }} og fortel kva de driv med, kvar og når de møtest og kven det er for, så legg
+          vi det inn.
         </p>
-        <a class="knapp" [href]="tipsLenkje" target="_blank" rel="noopener">Tips oss om eit lag</a>
       </div>
     </div>
   `,
@@ -228,9 +229,7 @@ export class Fritid {
 
   protected readonly stader = STADER;
   protected readonly malgrupper = MALGRUPPER;
-  protected readonly tipsLenkje =
-    'https://github.com/Nesdal/buigloppen/issues/new?title=' +
-    encodeURIComponent('Nytt lag eller ny trening: ');
+  protected readonly kontakt = KONTAKTPERSON;
 
   private readonly alleFaste = computed(() => this.service.sok({ type: 'fast' }));
 

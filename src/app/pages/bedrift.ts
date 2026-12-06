@@ -7,7 +7,8 @@ import { finnMatslag, finnSalskanal } from '../models/lokalmat';
 import { KINO_BEDRIFT_ID } from '../models/kino';
 import { BedriftService } from '../services/bedrift.service';
 import { OppslagKort } from '../components/oppslag-kort';
-import { OppslagService, sendInnLenkje } from '../services/oppslag.service';
+import { OppslagService } from '../services/oppslag.service';
+import { KONTAKTPERSON } from '../kontakt';
 import { nynorskDato } from '../dato';
 
 @Component({
@@ -152,12 +153,11 @@ import { nynorskDato } from '../dato';
             @if (b.kjelde) {
               <a [href]="b.kjelde" target="_blank" rel="noopener">Kjelde</a> ·
             }
-            <a [href]="meldFeil()" target="_blank" rel="noopener">Meld frå om feil</a>
+            Er noko feil, ta kontakt med {{ kontakt }}.
           </p>
           <p class="kjelde">
-            Driv du {{ b.namn }}? Har de ny meny, ein spesialitet eller anna nytt,
-            <a [href]="sendInn()" target="_blank" rel="noopener">send det inn her</a>, så vert det
-            vist på framsida.
+            Driv du {{ b.namn }}? Har de ein spesialitet eller anna nytt, ta kontakt med
+            {{ kontakt }}, så vert det vist på framsida.
           </p>
         </article>
       } @else {
@@ -180,7 +180,6 @@ export class BedriftSide {
   protected readonly kinoBedriftId = KINO_BEDRIFT_ID;
   protected readonly oppslag = computed(() => this.oppslagService.forBedrift(this.id()));
   protected readonly praktisk = computed(() => (this.bedrift()?.praktisk ?? []).map(delPraktisk));
-  protected readonly sendInn = computed(() => sendInnLenkje(this.bedrift()?.namn));
   protected readonly matslag = computed(() => (this.bedrift()?.lokalmat ?? []).map(finnMatslag));
   protected readonly sal = computed(() => (this.bedrift()?.sal ?? []).map(finnSalskanal));
   protected readonly kategori = computed(() => {
@@ -196,11 +195,7 @@ export class BedriftSide {
     if (!dato) return '';
     return nynorskDato(dato, { aar: true });
   });
-  protected readonly meldFeil = computed(
-    () =>
-      'https://github.com/Nesdal/buigloppen/issues/new?title=' +
-      encodeURIComponent(`Feil i oppføringa: ${this.bedrift()?.namn ?? ''}`),
-  );
+  protected readonly kontakt = KONTAKTPERSON;
   protected readonly telefonlenkje = computed(
     () => 'tel:' + (this.bedrift()?.telefon ?? '').replace(/[^\d+]/g, ''),
   );

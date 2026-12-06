@@ -43,29 +43,6 @@ export function kortDato(iso: string): string {
   return nynorskDato(iso);
 }
 
-/**
- * Lenkje der ei bedrift kan sende inn eit nytt oppslag. Opnar eit ferdig utfylt
- * skjema (GitHub-sak) som den som held lista ved like, legg inn i `oppslag.json`.
- */
-export function sendInnLenkje(bedriftNamn = ''): string {
-  const tittel = `Nytt oppslag${bedriftNamn ? ': ' + bedriftNamn : ''}`;
-  const tekst = [
-    `Bedrift: ${bedriftNamn}`,
-    'Kva slag: ny meny / spesialitet / sesong (t.d. julemeny) / tilbod / nyopna / anna nytt',
-    'Overskrift: ',
-    'Kort tekst (1–3 setningar): ',
-    'Vis frå dato: ',
-    'Vis til dato (valfritt, elles 30 dagar): ',
-    'Lenkje til meny, Facebook-innlegg e.l. (valfritt): ',
-  ].join('\n');
-  return (
-    'https://github.com/Nesdal/buigloppen/issues/new?title=' +
-    encodeURIComponent(tittel) +
-    '&body=' +
-    encodeURIComponent(tekst)
-  );
-}
-
 @Injectable({ providedIn: 'root' })
 export class OppslagService {
   private readonly oppslag: readonly Oppslag[] = oppslagData as Oppslag[];

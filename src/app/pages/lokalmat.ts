@@ -5,24 +5,9 @@ import { LokalmatKort } from '../components/lokalmat-kort';
 import { STADER, Stad } from '../models/bedrift';
 import { MATSLAG, Matslag, SALSKANALAR, Salskanal } from '../models/lokalmat';
 import { LokalmatService } from '../services/lokalmat.service';
+import { KONTAKTPERSON } from '../kontakt';
 
 type Endring = { matslag?: string; sal?: string; stad?: string };
-
-const MELD_INN =
-  'https://github.com/Nesdal/buigloppen/issues/new?title=' +
-  encodeURIComponent('Lokalmat: ') +
-  '&body=' +
-  encodeURIComponent(
-    [
-      'Namn på garden eller produsenten:',
-      'Stad i Gloppen:',
-      'Kva de sel (kjøt, ost, egg, frukt …):',
-      'Korleis ein får kjøpt det (gardsutsal, sjølvbetent, REKO, butikk, bestilling):',
-      'Adresse:',
-      'Telefon / e-post / nettstad / Facebook:',
-      'Sesong eller opningstider:',
-    ].join('\n\n'),
-  );
 
 /**
  * Lokalmat i Gloppen: gardar og produsentar, og kvar du får kjøpt maten.
@@ -138,10 +123,10 @@ const MELD_INN =
         <div class="boks">
           <h2>Sel du lokalmat?</h2>
           <p>
-            Har du gardsutsal, sel på REKO eller lagar mat for sal i Gloppen? Fortel oss om det, så
-            kjem du med her – gratis.
+            Har du gardsutsal, sel på REKO eller lagar mat for sal i Gloppen? Ta kontakt med
+            {{ kontakt }} og fortel kva du sel og korleis ein får kjøpt det, så kjem du med her –
+            gratis.
           </p>
-          <a class="knapp" [href]="meldInn" target="_blank" rel="noopener">Meld deg på</a>
           <p class="kjelde">
             Kafear og butikkar som sel lokalmat finn du òg under
             <a routerLink="/bedrifter" [queryParams]="{ sok: 'lokalmat' }">bedrifter</a>.
@@ -162,7 +147,7 @@ export class Lokalmat {
 
   protected readonly salskanalar = SALSKANALAR;
   protected readonly stader = STADER;
-  protected readonly meldInn = MELD_INN;
+  protected readonly kontakt = KONTAKTPERSON;
   protected readonly aktivitetar = this.service.aktivitetar();
 
   /** Berre matslag som nokon faktisk sel, så ingen knappar gjev null treff. */

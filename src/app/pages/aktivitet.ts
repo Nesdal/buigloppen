@@ -12,6 +12,7 @@ import {
 } from '../services/aktivitet.service';
 import { BedriftService } from '../services/bedrift.service';
 import { nynorskDato } from '../dato';
+import { KONTAKTPERSON } from '../kontakt';
 
 @Component({
   selector: 'app-aktivitet',
@@ -123,7 +124,7 @@ import { nynorskDato } from '../dato';
             @if (a.kjelde) {
               <a [href]="a.kjelde" target="_blank" rel="noopener">Kjelde</a> ·
             }
-            <a [href]="meldFeil()" target="_blank" rel="noopener">Meld frå om feil</a>
+            Er noko feil, ta kontakt med arrangøren eller {{ kontakt }}.
           </p>
         </article>
       } @else {
@@ -177,11 +178,7 @@ export class AktivitetSide {
     if (!dato) return '';
     return nynorskDato(dato, { aar: true });
   });
-  protected readonly meldFeil = computed(
-    () =>
-      'https://github.com/Nesdal/buigloppen/issues/new?title=' +
-      encodeURIComponent(`Feil i aktiviteten: ${this.aktivitet()?.tittel ?? ''}`),
-  );
+  protected readonly kontakt = KONTAKTPERSON;
   protected readonly telefonlenkje = computed(
     () => 'tel:' + (this.aktivitet()?.telefon ?? '').replace(/[^\d+]/g, ''),
   );

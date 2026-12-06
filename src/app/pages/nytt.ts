@@ -1,7 +1,8 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { OppslagKort } from '../components/oppslag-kort';
-import { OppslagService, sendInnLenkje } from '../services/oppslag.service';
+import { OppslagService } from '../services/oppslag.service';
+import { KONTAKTPERSON } from '../kontakt';
 
 @Component({
   selector: 'app-nytt',
@@ -34,15 +35,15 @@ import { OppslagService, sendInnLenkje } from '../services/oppslag.service';
       <div class="boks tips">
         <h2>Har du kafé, restaurant eller butikk?</h2>
         <p>
-          Fortel folk i Gloppen at det er noko nytt hos deg. Send inn ein kort tekst, så legg vi det
-          ut her og på framsida. Oppslaget vert vist i 30 dagar om du ikkje skriv noko anna.
+          Fortel folk i Gloppen at det er noko nytt hos deg. Ta kontakt med {{ kontakt }} med ein
+          kort tekst, så legg vi det ut her og på framsida. Oppslaget vert vist i 30 dagar om du
+          ikkje seier noko anna.
         </p>
-        <a class="knapp" [href]="sendInn" target="_blank" rel="noopener">Send inn noko nytt</a>
       </div>
     </div>
   `,
 })
 export class Nytt {
   protected readonly oppslag = inject(OppslagService).aktive();
-  protected readonly sendInn = sendInnLenkje();
+  protected readonly kontakt = KONTAKTPERSON;
 }

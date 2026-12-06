@@ -4,24 +4,9 @@ import { LokaleKort } from '../components/lokale-kort';
 import { STADER, Stad } from '../models/bedrift';
 import { FASILITETAR, Fasilitet, GJESTAR } from '../models/lokale';
 import { LokaleService } from '../services/lokale.service';
+import { KONTAKTPERSON } from '../kontakt';
 
 type Endring = { stad?: string; gjester?: string; har?: string };
-
-const MELD_INN =
-  'https://github.com/Nesdal/buigloppen/issues/new?title=' +
-  encodeURIComponent('Lokale: ') +
-  '&body=' +
-  encodeURIComponent(
-    [
-      'Namn på lokalet:',
-      'Stad i Gloppen:',
-      'Kor mange er det plass til (ved bord / totalt):',
-      'Fasilitetar (kjøkken, servise, scene, lyd, prosjektor, overnatting …):',
-      'Kven leiger ut, og kven skal ein kontakte:',
-      'Telefon / e-post / nettstad / bookinglenkje:',
-      'Adresse:',
-    ].join('\n\n'),
-  );
 
 /**
  * Lokale til leige i Gloppen: grendehus, samfunnshus, kulturhus og selskapslokale.
@@ -116,10 +101,9 @@ const MELD_INN =
         <div class="boks">
           <h2>Leiger du ut eit lokale?</h2>
           <p>
-            Manglar lokalet ditt, eller har det byta kontaktperson? Send oss opplysningane, så legg
-            vi det inn – gratis.
+            Manglar lokalet ditt, eller har det byta kontaktperson? Ta kontakt med {{ kontakt }}, så
+            legg vi det inn – gratis.
           </p>
-          <a class="knapp" [href]="meldInn" target="_blank" rel="noopener">Meld inn lokale</a>
         </div>
       </div>
     </section>
@@ -137,7 +121,7 @@ export class LokaleOversikt {
   protected readonly stader = STADER;
   protected readonly gjestar = GJESTAR;
   protected readonly fasilitetar = FASILITETAR;
-  protected readonly meldInn = MELD_INN;
+  protected readonly kontakt = KONTAKTPERSON;
 
   protected readonly stadNamn = computed(() => {
     const s = this.stad();

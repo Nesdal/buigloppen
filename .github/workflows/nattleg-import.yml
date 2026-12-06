@@ -30,8 +30,14 @@ jobs:
 
       - run: npm ci
 
+      # Visit Gloppen: berre sider endra siste veka. Importen køyrer kvar natt, så nye og endra
+      # arrangement vert fanga opp, og kjende komande arrangement vert alltid henta på nytt.
+      # Veka gjev rom for nokre netter med feil. Køyr `npm run import` lokalt for full sjekk.
       - name: Hent arrangement og kino
-        run: npm run import
+        run: |
+          npm run import:visit-gloppen -- --dagar 7
+          npm run import:trivselshagen
+          npm run import:ticketco
 
       - name: Køyr testane
         run: npx ng test --watch=false

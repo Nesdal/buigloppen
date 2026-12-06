@@ -4,6 +4,7 @@
 // Køyr:  npm run import:visit-gloppen
 //        npm run import:visit-gloppen -- --prov        (vis kva som ville endra seg, skriv ikkje)
 //        npm run import:visit-gloppen -- --manader 24  (sjå lenger attende i sitemap, standard 12)
+//        npm run import:visit-gloppen -- --dagar 7     (berre sider endra siste veka, for nattleg import)
 //
 // Korleis:
 // - Kalendersida viser berre dei første arrangementa, så skriptet les òg sitemap-fila over alle
@@ -29,9 +30,16 @@ const PAUSE_MS = 400;
 const argv = process.argv.slice(2);
 const prov = argv.includes('--prov');
 const manaderArg = argv.indexOf('--manader');
+const dagarArg = argv.indexOf('--dagar');
 const manader = manaderArg >= 0 ? Number(argv[manaderArg + 1]) : 12;
 if (!Number.isFinite(manader) || manader <= 0) {
   console.error('--manader må vere eit positivt tal.');
+  process.exit(1);
+}
+// Kor langt attende i sitemap vi ser etter endra arrangementssider. --dagar går føre --manader.
+const dagar = dagarArg >= 0 ? Number(argv[dagarArg + 1]) : Math.round(manader * 30.4);
+if (!Number.isInteger(dagar) || dagar <= 0) {
+  console.error('--dagar må vere eit positivt heiltal.');
   process.exit(1);
 }
 
@@ -271,7 +279,7 @@ const funne = new Map(arrangementISide(await hent(KALENDER)).map((e) => [e.slug,
 
 console.log(`Hentar ${SITEMAP} …`);
 const sitemap = lesSitemap(await hent(SITEMAP));
-const grense = leggTilDagar(idag, -Math.round(manader * 30.4));
+const grense = leggTilDagar(idag, -dagar);
 const skalHentast = [...sitemap]
   .filter(([slug, lastmod]) => {
     if (funne.has(slug)) return false;

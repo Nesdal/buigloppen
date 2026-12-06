@@ -134,7 +134,7 @@ hentar komande arrangement frå [arrangementkalenderen på visit-gloppen.no](htt
 
 - Kategori, stad, arrangør og stikkord vert gjetta ut frå tittel og adresse. Rett dei gjerne for hand. Neste import tek vare på det du har endra i `kategori`, `stad`, `lokale`, `malgruppe`, `arrangor`, `bedriftId`, `stikkord`, `skildring` og `pamelding`. Dato, tid, tittel og kort skildring vert alltid oppdaterte frå kjelda.
 - Importerte arrangement er dei som har `kjelde` på visit-gloppen.no. Dei som er over eller avlyste, vert fjerna. Andre oppføringar i fila vert ikkje rørte.
-- `-- --prov` viser kva som ville endra seg utan å skrive noko. `-- --manader 24` ser lenger attende etter endra arrangementssider (standard 12 månader).
+- `-- --prov` viser kva som ville endra seg utan å skrive noko. `-- --manader 24` ser lenger attende etter endra arrangementssider (standard 12 månader), og `-- --dagar 7` berre på den siste veka.
 - Nye stader, lokale og arrangørar kan leggjast inn øvst i [`scripts/importer-visit-gloppen.mjs`](scripts/importer-visit-gloppen.mjs).
 
 ### Kino og kultursal i Trivselshagen
@@ -165,8 +165,9 @@ hentar arrangement frå arrangørsidene på TicketCo, t.d. Andredagsfesten til G
 
 ### Automatisk import kvar natt
 
-GitHub Actions køyrer `npm run import` kvar natt kl. 03 (04 om sommaren), sjå [`.github/workflows/nattleg-import.yml`](.github/workflows/nattleg-import.yml). Går testane gjennom og noko er endra, vert `aktivitetar.json` og `kino.json` committa og pusha til `main`, og Vercel publiserer sida på nytt. Det krev at Vercel-prosjektet er kopla til GitHub-repoet (Vercel → Settings → Git). Køyr han for hand under **Actions → Nattleg import → Run workflow**.
+GitHub Actions køyrer alle tre importane kvar natt kl. 03 (04 om sommaren), sjå [`.github/workflows/nattleg-import.yml`](.github/workflows/nattleg-import.yml). Går testane gjennom og noko er endra, vert `aktivitetar.json` og `kino.json` committa og pusha til `main`, og Vercel publiserer sida på nytt. Det krev at Vercel-prosjektet er kopla til GitHub-repoet (Vercel → Settings → Git). Køyr han for hand under **Actions → Nattleg import → Run workflow**.
 
+- Om natta ser visit-gloppen-importen berre etter arrangementssider som er endra siste veka (`--dagar 7`), så ho tek under eitt minutt i staden for fem. Kjende komande arrangement vert alltid henta på nytt. Har importen feila i meir enn ei veke, køyr `npm run import` lokalt for ein full sjekk.
 - Feltrettingar du gjer for hand, vert tekne vare på, men nye arrangement kjem ut utan at nokon ser over dei. Sjå gjerne over commitane frå `github-actions[bot]` av og til.
 - Feilar importen eller testane, vert ingenting pusha, og GitHub sender e-post om at jobben feila.
 - Hugs `git pull` før du endrar dataa lokalt, så du ikkje får konfliktar med den nattlege commiten.

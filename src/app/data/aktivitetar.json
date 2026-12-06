@@ -1,43 +1,5 @@
 [
   {
-    "id": "julebord-pa-gloppen-hotell-12",
-    "tittel": "Julebord på Gloppen Hotell",
-    "type": "arrangement",
-    "kategori": "sosialt",
-    "stad": "Sandane",
-    "lokale": "Gloppen Hotell",
-    "kortSkildring": "På Gloppen Hotell inviterer vi til julebord med tradisjon, koseleg atmosfære og gode lokale smakar, i historiske lokale som er pynta til jul.",
-    "dato": "2026-12-05",
-    "starttid": "18:00",
-    "sluttid": "02:30",
-    "malgruppe": ["vaksne"],
-    "arrangor": "Gloppen Hotell",
-    "bedriftId": "gloppen-hotell",
-    "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-gloppen-hotell-12",
-    "stikkord": ["jul", "mat"],
-    "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-gloppen-hotell-12",
-    "sjekka": "2026-12-05"
-  },
-  {
-    "id": "julebord-pa-solvane-matbar-4",
-    "tittel": "Julebord på Sølvane Matbar",
-    "type": "arrangement",
-    "kategori": "sosialt",
-    "stad": "Sandane",
-    "lokale": "Sølvane Matbar",
-    "kortSkildring": "Kom og opplev julemagien midt i Sandane sentrum når julen inntar Sølvane Matbar!",
-    "dato": "2026-12-05",
-    "starttid": "18:00",
-    "sluttid": "03:00",
-    "malgruppe": ["vaksne"],
-    "arrangor": "Sølvane Matbar",
-    "bedriftId": "solvane-matbar",
-    "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-4",
-    "stikkord": ["jul", "mat"],
-    "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-4",
-    "sjekka": "2026-12-05"
-  },
-  {
     "id": "apen-julelave-og-servering-pa-solvane-gard-1",
     "tittel": "Åpen julelåve og servering på Sølvane Gard",
     "type": "arrangement",
@@ -53,7 +15,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/apen-julelave-og-servering-pa-solvane-gard-1",
     "stikkord": ["jul"],
     "kjelde": "https://www.visit-gloppen.no/event-details/apen-julelave-og-servering-pa-solvane-gard-1",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julelunsj-pa-solvane-matbar",
@@ -71,7 +33,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julelunsj-pa-solvane-matbar",
     "stikkord": ["jul"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julelunsj-pa-solvane-matbar",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "familiejulebord-pa-gloppen-hotell-3",
@@ -89,7 +51,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/familiejulebord-pa-gloppen-hotell-3",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.visit-gloppen.no/event-details/familiejulebord-pa-gloppen-hotell-3",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julesong-i-vereide-kyrkje",
@@ -105,7 +67,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julesong-i-vereide-kyrkje",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julesong-i-vereide-kyrkje",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julebord-pa-gloppen-hotell-13",
@@ -124,7 +86,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-gloppen-hotell-13",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-gloppen-hotell-13",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "lutefisk-spesial-pa-solvane-matbar-1",
@@ -141,7 +103,7 @@
     "bedriftId": "solvane-matbar",
     "nettstad": "https://www.visit-gloppen.no/event-details/lutefisk-spesial-pa-solvane-matbar-1",
     "kjelde": "https://www.visit-gloppen.no/event-details/lutefisk-spesial-pa-solvane-matbar-1",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julebord-pa-gloppen-hotell-14",
@@ -160,7 +122,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-gloppen-hotell-14",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-gloppen-hotell-14",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julebord-pa-solvane-matbar-5",
@@ -179,7 +141,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-5",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-5",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "museumssondag-jul-pa-museet",
@@ -196,7 +158,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/museumssondag-jul-pa-museet",
     "stikkord": ["jul"],
     "kjelde": "https://www.visit-gloppen.no/event-details/museumssondag-jul-pa-museet",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "middag-og-jule-vinsmaking-med-linda-baroli-pa-solvane-matbar",
@@ -215,7 +177,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/middag-og-jule-vinsmaking-med-linda-baroli-pa-solvane-matbar",
     "stikkord": ["jul"],
     "kjelde": "https://www.visit-gloppen.no/event-details/middag-og-jule-vinsmaking-med-linda-baroli-pa-solvane-matbar",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "konsert-i-vereide-kyrkje",
@@ -231,7 +193,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/konsert-i-vereide-kyrkje",
     "stikkord": ["musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/konsert-i-vereide-kyrkje",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "quiz-pa-fork-tap",
@@ -248,7 +210,7 @@
     "bedriftId": "forktap",
     "nettstad": "https://www.visit-gloppen.no/event-details/quiz-pa-fork-tap",
     "kjelde": "https://www.visit-gloppen.no/event-details/quiz-pa-fork-tap",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "pubkveld-pa-gloppen-hotell",
@@ -266,7 +228,7 @@
     "bedriftId": "gloppen-hotell",
     "nettstad": "https://www.visit-gloppen.no/event-details/pubkveld-pa-gloppen-hotell",
     "kjelde": "https://www.visit-gloppen.no/event-details/pubkveld-pa-gloppen-hotell",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julebord-pa-solvane-matbar-7",
@@ -285,7 +247,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-7",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-7",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julegoy-pa-solvane-matbar",
@@ -303,7 +265,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julegoy-pa-solvane-matbar",
     "stikkord": ["jul"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julegoy-pa-solvane-matbar",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "julekonsert-i-breim-kyrkje",
@@ -319,7 +281,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julekonsert-i-breim-kyrkje",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julekonsert-i-breim-kyrkje",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "konsert-pa-lauget-kongerokelse-pa-bitte-lille-julaften",
@@ -337,7 +299,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/konsert-pa-lauget-kongerokelse-pa-bitte-lille-julaften",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/konsert-pa-lauget-kongerokelse-pa-bitte-lille-julaften",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "konsert-knut-reiersrud-og-geir-sundstol",
@@ -354,7 +316,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/konsert-knut-reiersrud-og-geir-sundstol",
     "stikkord": ["musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/konsert-knut-reiersrud-og-geir-sundstol",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "strikkehelg-i-gloppen",
@@ -372,7 +334,7 @@
     "bedriftId": "gloppen-hotell",
     "nettstad": "https://www.visit-gloppen.no/event-details/strikkehelg-i-gloppen",
     "kjelde": "https://www.visit-gloppen.no/event-details/strikkehelg-i-gloppen",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "pederhusveka-2027",
@@ -388,7 +350,7 @@
     "sluttid": "20:00",
     "nettstad": "https://www.visit-gloppen.no/event-details/pederhusveka-2027",
     "kjelde": "https://www.visit-gloppen.no/event-details/pederhusveka-2027",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "norsk-countrytreff-2027",
@@ -404,7 +366,7 @@
     "sluttid": "16:00",
     "nettstad": "https://www.visit-gloppen.no/event-details/norsk-countrytreff-2027",
     "kjelde": "https://www.visit-gloppen.no/event-details/norsk-countrytreff-2027",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "gloppen-u40-smaken-av-attat-2026",
@@ -1566,24 +1528,6 @@
     "sjekka": "2026-11-24"
   },
   {
-    "id": "trivselshagen-10105",
-    "tittel": "Håvard Husevåg med band inviterer til julekonsert",
-    "type": "arrangement",
-    "kategori": "kultur",
-    "stad": "Sandane",
-    "lokale": "Trivselshagen kultursal",
-    "kortSkildring": "Etter fem år utan julekonsert på Sandane tek Håvard endeleg opp igjen tråden. Etter deltakinga i The Voice i starten av 2026 har Håvard sett inn støtet for alvor i si eiga musikalske karriere.",
-    "skildring": "Etter fem år utan julekonsert på Sandane tek Håvard endeleg opp igjen tråden.\n\nEtter deltakinga i The Voice i starten av 2026 har Håvard sett inn støtet for alvor i si eiga musikalske karriere. No kjem han heim igjen til Sandane, etter eit aktivt musikarliv i Oslo, med eit band sett saman av unge, spelesugne Oslo-musikarar som brenn for musikken.\n\nHåvard hentar inspirasjon frå gospel, soul, pop og country, og publikum kan vente seg ein julekonsert med varme, nerve og musikalsk overskot. Det blir kjende juleklassikarar i nye drakter, sterke melodiar og eit uttrykk som både løftar, rører og samlar folk inn mot jul.",
-    "dato": "2026-12-05",
-    "starttid": "20:00",
-    "sluttid": "21:30",
-    "pamelding": "https://ebillett.no/trivselshagen/10105",
-    "nettstad": "https://ebillett.no/trivselshagen/10105",
-    "stikkord": ["jul", "musikk"],
-    "kjelde": "https://ebillett.no/trivselshagen/10105",
-    "sjekka": "2026-12-05"
-  },
-  {
     "id": "trivselshagen-9481",
     "tittel": "Gloppen kulturskule sin store julekonsert",
     "type": "arrangement",
@@ -1599,7 +1543,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/9481",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/9481",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10073",
@@ -1617,7 +1561,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10073",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10073",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10761",
@@ -1635,7 +1579,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10761",
     "stikkord": ["jul"],
     "kjelde": "https://ebillett.no/trivselshagen/10761",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-9897",
@@ -1653,7 +1597,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/9897",
     "stikkord": ["dans"],
     "kjelde": "https://ebillett.no/trivselshagen/9897",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10787",
@@ -1672,7 +1616,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10787",
     "stikkord": ["musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10787",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10736",
@@ -1690,7 +1634,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10736",
     "stikkord": ["musikk", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/10736",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10533",
@@ -1708,7 +1652,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10533",
     "stikkord": ["musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10533",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10573",
@@ -1726,7 +1670,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10573",
     "stikkord": ["teater", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/10573",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-9935",
@@ -1743,7 +1687,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/9935",
     "stikkord": ["jul", "teater", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/9935",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10543",
@@ -1761,7 +1705,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10543",
     "stikkord": ["teater", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/10543",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10207",
@@ -1779,7 +1723,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10207",
     "stikkord": ["teater"],
     "kjelde": "https://ebillett.no/trivselshagen/10207",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10806",
@@ -1796,7 +1740,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10806",
     "nettstad": "https://ebillett.no/trivselshagen/10806",
     "kjelde": "https://ebillett.no/trivselshagen/10806",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10822",
@@ -1813,7 +1757,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10822",
     "nettstad": "https://ebillett.no/trivselshagen/10822",
     "kjelde": "https://ebillett.no/trivselshagen/10822",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10851",
@@ -1830,7 +1774,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10851",
     "nettstad": "https://ebillett.no/trivselshagen/10851",
     "kjelde": "https://ebillett.no/trivselshagen/10851",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10203",
@@ -1848,7 +1792,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10203",
     "stikkord": ["musikk", "teater"],
     "kjelde": "https://ebillett.no/trivselshagen/10203",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "trivselshagen-10209",
@@ -1866,7 +1810,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10209",
     "stikkord": ["musikk", "teater"],
     "kjelde": "https://ebillett.no/trivselshagen/10209",
-    "sjekka": "2026-12-05"
+    "sjekka": "2026-12-06"
   },
   {
     "id": "ticketco-andredagsfest-2026-i-gimle",

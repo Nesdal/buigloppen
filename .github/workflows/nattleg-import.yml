@@ -1,11 +1,13 @@
-# Hentar arrangement og kinoprogram kvar natt og pushar endringane til main.
+# Hentar arrangement og kinoprogram to gonger om dagen og pushar endringane til main.
 # Vercel byggjer og publiserer sida på nytt når det kjem ein ny commit.
 name: Nattleg import
 
 on:
   schedule:
-    # Kl. 02:00 UTC = 03:00 norsk vintertid, 04:00 sommartid.
+    # Kl. 02:00 og 14:00 UTC = 03:00 og 15:00 norsk vintertid, 04:00 og 16:00 sommartid.
+    # Ettermiddagskøyringa får med arrangement som vart lagde ut same dag.
     - cron: '0 2 * * *'
+    - cron: '0 14 * * *'
   # Gjer det mogleg å køyre importen for hand frå Actions-fana.
   workflow_dispatch:
 

@@ -1808,10 +1808,10 @@
     "starttid": "19:00",
     "sluttid": "20:30",
     "arrangor": "Ose Kammerspel",
-    "pamelding": "https://osekammerspel.ticketco.events/no/sv/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
-    "nettstad": "https://osekammerspel.ticketco.events/no/sv/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
+    "pamelding": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
+    "nettstad": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
     "stikkord": ["jul", "musikk"],
-    "kjelde": "https://osekammerspel.ticketco.events/no/sv/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
+    "kjelde": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
     "sjekka": "2026-12-09"
   },
   {
@@ -1866,6 +1866,24 @@
     "bedriftId": "gloppen-folkebibliotek",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31154&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31154&lang=11&mid1=153419",
+    "sjekka": "2026-12-09"
+  },
+  {
+    "id": "kommune-31176",
+    "tittel": "Galleri Fjæra",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Anna stad i Gloppen",
+    "lokale": "Galleri Fjæra - Krånavegen 21",
+    "kortSkildring": "Gjesteutstillarane våre i desember er Solveig Tingnes Kandal og dottera Sara. Ta turen innom, nyt kunsten og finn gjerne ei unik julegåve til nokon du er glad i. Vi gler oss til å sjå dykk!",
+    "skildring": "Gjesteutstillarane våre i desember er Solveig Tingnes Kandal og dottera Sara. Ta turen innom, nyt kunsten og finn gjerne ei unik julegåve til nokon du er glad i.\n\nVi gler oss til å sjå dykk!\n\nHjarteleg velkomne innom til ein triveleg førjulsdag på Galleriet.",
+    "dato": "2026-12-10",
+    "starttid": "12:00",
+    "sluttid": "20:00",
+    "arrangor": "Galleri Fjæra",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31176&lang=11&mid1=153419",
+    "stikkord": ["jul"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31176&lang=11&mid1=153419",
     "sjekka": "2026-12-09"
   },
   {
@@ -1934,6 +1952,23 @@
     "arrangor": "Gloppen høyrselsforbund",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30960&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30960&lang=11&mid1=153419",
+    "sjekka": "2026-12-09"
+  },
+  {
+    "id": "kommune-31175",
+    "tittel": "Felekurs i Breim",
+    "type": "arrangement",
+    "kategori": "kurs",
+    "stad": "Breim",
+    "lokale": "Breim skule",
+    "kortSkildring": "Instruktør: Liv Fridtun Påmelding til Liv, tlf 915 34 679 - innan 15. desember 2026.",
+    "skildring": "Instruktør: Liv Fridtun\n\nPåmelding til Liv, tlf 915 34 679 - innan 15. desember 2026.",
+    "dato": "2026-12-15",
+    "starttid": "00:00",
+    "sluttid": "23:59",
+    "arrangor": "Breim spelemannslag",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31175&lang=11&mid1=153419",
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31175&lang=11&mid1=153419",
     "sjekka": "2026-12-09"
   },
   {

@@ -56,6 +56,15 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10835"
+        },
+        {
+          "dato": "2026-12-20",
+          "tid": "17:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10841"
         }
       ]
     },
@@ -100,7 +109,7 @@
       "id": "dune-part-three",
       "tittel": "Dune: Part Three",
       "sjanger": "Sci-Fi, Drama, Action",
-      "aldersgrense": "15",
+      "aldersgrense": "12",
       "lengd": 150,
       "omtale": "Alt har ledet til dette øyeblikket.\n\nWarner Bros. Pictures og Legendary Pictures presenterer DUNE: PART THREE, den episke avslutningen på den Oscar-nominerte filmskaperen Denis Villeneuves prisbelønnede trilogi.\n\nFilmen har Oscar-nominerte Timothée Chalamet, Zendaya, Jason Momoa, Oscar-nominerte Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Oscar-nominerte Charlotte Rampling, Anya Taylor-Joy og Robert Pattinson, samt Oscar-vinner Javier Bardem på rollelisten.\n\nVilleneuve regisserer etter et manus av Villeneuve og Brian K. Vaughan, basert på romanene skrevet av Frank Herbert. Filmen er produsert av Oscar-nominerte Mary Parent, Cale Boyter, Villeneuve og Tanya Lapointe, og Joe Caracciolo, og har eksekutive produsenter Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison og Jessica Derhammer.\n\nBak kameraet har Villeneuve med seg den Oscar-vinnende fotografen Linus Sandgren, den Oscar-vinnende produksjonsdesigneren Patrice Vermette, den Oscar-vinnende klipperen Joe Walker, den Oscar-nominerte kostymedesigneren Jacqueline West, den Oscar-nominerte castingansvarlige Francine Maisler og den Oscar-vinnende komponisten Hans Zimmer.\n\nWarner Bros. Pictures og Legendary Pictures presenterer en film av Denis Villeneuve, DUNE: PART THREE, på kino over hele landet fra 16. desember.",
       "visingar": [
@@ -157,6 +166,34 @@
           "tale": "Original tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10833"
+        },
+        {
+          "dato": "2026-12-28",
+          "tid": "20:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10866"
+        }
+      ]
+    },
+    {
+      "id": "katten-med-hatten",
+      "tittel": "Katten med hatten",
+      "sjanger": "Komedie, Familiefilm, Barnefilm, Animasjon",
+      "aldersgrense": "6",
+      "lengd": 107,
+      "omtale": "Møt Katten med hatten – som du aldri har sett ham før! Fra den magiske fantasien til Dr. Seuss kommer Katten med hatten til det store lerretet i sin første animerte kinofilm – et helt nytt, episk eventyr der rampestreker, magi og kaos råder\n\nKatten gjør det han kan best: sprer glede til barn på sin unike, morsomme og uimotståelig frekke måte, og tar publikum med på en fantastisk reise gjennom en verden de aldri har sett før.\n\nI filmen får vår helt sitt tøffeste oppdrag hittil for I.I.I.I. (Instituttet for Institusjon av Inspirasjon og Imaginasjon, AS): å muntre opp Gabby og Sebastian, et søskenpar som sliter med å tilpasse seg etter å ha flyttet til en ny by. Katten er kjent for å ta ting litt for langt – og dette kan være hans siste sjanse til å bevise hva han er god for... eller miste den magiske hatten sin!\n\nRegissert av Alessandro Carloni og Erica Rivinoja, markerer \"Katten med hatten\" Warner Bros. Pictures Animations første helaftens kinofilm. Filmen kommer på kino 4. desember, med både norsk og engelsk tale.",
+      "visingar": [
+        {
+          "dato": "2026-12-20",
+          "tid": "14:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Uten tekst",
+          "billett": "https://ebillett.no/trivselshagen/10858"
         }
       ]
     },
@@ -164,7 +201,7 @@
       "id": "bukkene-bruse-drar-til-syden",
       "tittel": "Bukkene Bruse drar til Syden",
       "aldersgrense": "A",
-      "lengd": 74,
+      "lengd": 77,
       "omtale": "De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens beste ferie. Vel fremme i Syden venter rar mat, uforståelig språk og et hotell som faller fra hverandre.\n\nDrømmeferien ser likevel ut til å være reddet når de får et ledig rom på luksushotellet Gran Diosa. Det bukkene ikke vet, er at Trollet er hotelldirektør, og at det å bli spist er inkludert i «all inclusive»-pakka.",
       "visingar": [
         {
@@ -229,6 +266,62 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10834"
+        }
+      ]
+    },
+    {
+      "id": "angry-birds-3",
+      "tittel": "Angry Birds 3",
+      "sjanger": "Barnefilm, Animasjon",
+      "aldersgrense": "A",
+      "lengd": 97,
+      "omtale": "Angry Birds er tilbake, nå med nye fuglunger!\n\nRed møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.",
+      "visingar": [
+        {
+          "dato": "2026-12-26",
+          "tid": "15:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10754"
+        },
+        {
+          "dato": "2026-12-27",
+          "tid": "15:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10756"
+        }
+      ]
+    },
+    {
+      "id": "i-play-rocky",
+      "tittel": "I Play Rocky",
+      "sjanger": "Komedie, Drama",
+      "aldersgrense": "9",
+      "lengd": 128,
+      "omtale": "Årets feelgood film\n\nI PLAY ROCKY forteller den utrolige historien om hvordan en ukjent skuespiller ved navn Sylvester Stallone mot alle odds fikk laget det som skulle bli et av de største fenomenene i Hollywoods historie: ROCKY - med han selv i hovedrollen.\n\nI PLAY ROCKY er regissert av Peter Farrelly som vant Oscar for GREEN BOOK. Hovedrolleinnehaver Anthony Ippolito leverer en glimrende skuespillerprestasjon som Sylvester Stallone.\n\nI 2026 er det 50 år siden den opprinnelige ROCKY-filmen hadde kinopremiere i USA. Filmen ble et enormt fenomen, vant Oscar for beste film og gjorde Sylvester Stallone til en filmstjerne over natten. Med stort hjerte og mye humor forteller I PLAY ROCKY den utrolige historien om hvordan Stallone fikk ideen og skrev manus til filmen - og insisterte på at bare han kunne spille Rocky Balboa.\n\n\"powerful, moving and inspiring\" - Deadline\n\n\"The film carries the same magic and fervor as the 1976 original\" - Variety\n\n\"an irresistible crowdpleaser\" - Awards Buzz",
+      "visingar": [
+        {
+          "dato": "2026-12-27",
+          "tid": "20:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10845"
+        },
+        {
+          "dato": "2026-12-30",
+          "tid": "20:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10853"
         }
       ]
     },

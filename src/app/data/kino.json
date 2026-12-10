@@ -1,43 +1,7 @@
 {
-  "henta": "2026-12-09",
+  "henta": "2026-12-10",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "caravaggio-exhibition-on-screen",
-      "tittel": "Caravaggio (Exhibition on Screen)",
-      "lengd": 100,
-      "omtale": "Mysterium, intriger, skjønnhet, lidenskap, mord – se Caravaggio i et helt nytt lys i denne dramatiske biografien.\n\nFem år i arbeid, og dette er den mest omfattende filmen som noensinne er laget om denne revolusjonerende kunstneren. Med førstehånds vitnesbyrd fra kunstneren selv, like før hans mystiske forsvinning, avdekker filmen Caravaggio som aldri før. Med mesterverk etter mesterverk og bidrag fra ledende eksperter fra hele verden, tar Caravaggio publikum med inn i de skjulte historiene bak kunstnerens liv – og setter sammen sporene som ligger gjemt i hans utrolige kunst.\n\nCaravaggios mesterverk er blant kunsthistoriens mest gjenkjennelige. Ingen andre bruker hans signaturblanding av dramatisk lys, rå naturalisme og dristige, slående figurer. De forbløffende maleriene har fengslet publikum i århundrer. Men bak dem ligger et enda dypere mysterium – ett som fortsatt lokker oss til å grave dypere. Hva forteller disse mesterverkene om mannen bak penselen? De fascinerende selvportrettene i verkene hans – noen ganger forkledd, noen ganger i klartekst – gir et sjeldent innblikk i hans sinn og indre kamper. Bli med når vi nøster opp historien om en av historiens mest geniale, sammensatte og kontroversielle skikkelser.",
-      "visingar": [
-        {
-          "dato": "2026-12-09",
-          "tid": "11:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10703"
-        }
-      ]
-    },
-    {
-      "id": "pensjonskuppet",
-      "tittel": "Pensjonskuppet",
-      "sjanger": "Komedie, Action",
-      "aldersgrense": "9",
-      "lengd": 110,
-      "omtale": "Årets villeste komedie!\n\nEtter 40 år som lojal hjemmeværende kone, får Annema sparken - til fordel for en yngre modell. Sammen med karrierekvinnen Nina, som går ut på dato for arbeidslivet, og rebellen Mona, bestemmer trioen seg for å pensjonere seg fra lovlydigheten. De planlegger et umulig kupp: å rane selveste Oljefondet. En ellevill komedie om en høyst uventet førtidspensjon.",
-      "visingar": [
-        {
-          "dato": "2026-12-09",
-          "tid": "19:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10847"
-        }
-      ]
-    },
     {
       "id": "the-hunger-games-sunrise-on-the-reaping",
       "tittel": "The Hunger Games: Sunrise on the Reaping",

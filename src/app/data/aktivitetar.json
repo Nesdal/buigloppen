@@ -1805,6 +1805,24 @@
     "sjekka": "2026-12-11"
   },
   {
+    "id": "trivselshagen-10868",
+    "tittel": "Gloppen Musikkfest: Festivalpass",
+    "type": "arrangement",
+    "kategori": "kultur",
+    "stad": "Sandane",
+    "lokale": "Trivselshagen",
+    "kortSkildring": "Gloppen Musikkfest 2027: Gledeleg gjenhør med Det Norske Kammerorkester - og Nikita! Endeleg kan vi fortelje at Det Norske Kammerorkester skal vitje Gloppen på ny!",
+    "skildring": "Gloppen Musikkfest 2027: Gledeleg gjenhør med Det Norske Kammerorkester - og Nikita!\n\nEndeleg kan vi fortelje at Det Norske Kammerorkester skal vitje Gloppen på ny! Dei vert festivalorkesteret vårt i september. Mange fekk med seg nokre av dei mange høgdspunkta då orkesteret sist var i Gloppen i 2021. No feirer dei 50 år, og har valt å markere jubileumsåret med å mellom anna vitje ei rekke festivalar på vestlandet. Vi tykkjer det er ei ære at dei ville kome til oss - igjen! No med Pekka Kuusisto i spissen, som har vore kunstnarleg leiar sidan sesongen 2021/2022.\n\nI tillegg til Kammerorkesteret kan vi alt no avsløre at festivalpianist 2027 er Nikita Khnykin. Mange hugsar han får Startgropa 2026 og festivalen i haust. Han både imponerte og sjarmerte. Vi gler oss verkeleg til at han skal få enno meir av kva han kan by på i september som kjem. Nikita har ei stor framtid, og vi er takksame for å få henge med på vegen.\n\nGjennom festivalveka 7.-11. september 2027 kjem det både kjende postar og nye krumspring. Meir om dette på nyåret - for NO må du berre sørge for å sikre deg festivalpass til superduper tilbodspris. Tilbodet gjeld ut 2026.",
+    "dato": "2027-09-07",
+    "starttid": "18:00",
+    "sluttid": "20:00",
+    "pamelding": "https://ebillett.no/trivselshagen/10868",
+    "nettstad": "https://ebillett.no/trivselshagen/10868",
+    "stikkord": ["musikk"],
+    "kjelde": "https://ebillett.no/trivselshagen/10868",
+    "sjekka": "2026-12-11"
+  },
+  {
     "id": "trivselshagen-10209",
     "tittel": "Teater Vestland: Juksa litt",
     "type": "arrangement",
@@ -1892,6 +1910,24 @@
     "sluttid": "23:59",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31167&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31167&lang=11&mid1=153419",
+    "sjekka": "2026-12-11"
+  },
+  {
+    "id": "kommune-31192",
+    "tittel": "Generasjons - gudsteneste i Sandane kyrkje",
+    "type": "arrangement",
+    "kategori": "kultur",
+    "stad": "Sandane",
+    "lokale": "Sandane kyrkje",
+    "kortSkildring": "Små og store og midtimellom er veldig velkomne til ei kjekk og fin familiegudsteneste. Her blir det både lys, løver og englar. Vidar prest har med seg skattekiste, og lovsangsgruppa styrer musikken.",
+    "skildring": "Små og store og midtimellom er veldig velkomne til ei kjekk og fin familiegudsteneste. Her blir det både lys, løver og englar. Vidar prest har med seg skattekiste, og lovsangsgruppa styrer musikken.\n\nGenerasjonsgudstenesta er som vanleg spesielt tilrettelagt for alle mellom 0 og 109 år, og etter gudstenesta kosar vi oss med lussekattar, saft og kaffi.\n\nOfferformål: Kyrkjelydsarbeidet\n\nPreiketekst: Luk 3,7-18\n\nNattverd\n\nPrest: Vidar Bjotveit\n\nOrganist: Morten Leirgul\n\nVi gledar oss veldig!\n\nVelkomne!",
+    "dato": "2026-12-13",
+    "starttid": "11:00",
+    "sluttid": "12:30",
+    "arrangor": "Kyrkja i Gloppen",
+    "nettstad": "https://www.gloppen.kyrkja.no/",
+    "stikkord": ["musikk"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31192&lang=11&mid1=153419",
     "sjekka": "2026-12-11"
   },
   {
@@ -2039,6 +2075,23 @@
     "sjekka": "2026-12-11"
   },
   {
+    "id": "kommune-31194",
+    "tittel": "Julaftangudsteneste i Breim kyrkje",
+    "type": "arrangement",
+    "kategori": "kultur",
+    "stad": "Breim",
+    "lokale": "Breim kyrkje",
+    "kortSkildring": "Breimskoret deltek.",
+    "dato": "2026-12-24",
+    "starttid": "14:00",
+    "sluttid": "15:30",
+    "arrangor": "Kyrkja i Gloppen",
+    "nettstad": "https://www.gloppen.kyrkja.no/",
+    "stikkord": ["jul", "musikk"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31194&lang=11&mid1=153419",
+    "sjekka": "2026-12-11"
+  },
+  {
     "id": "kommune-31111",
     "tittel": "Julaftangudsteneste i Vereide kyrkje",
     "type": "arrangement",
@@ -2105,6 +2158,25 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31080&lang=11&mid1=153419",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31080&lang=11&mid1=153419",
+    "sjekka": "2026-12-11"
+  },
+  {
+    "id": "kommune-31191",
+    "tittel": "Romjulslunsj med smørbrød",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Sandane",
+    "lokale": "Sølvane Matbar",
+    "kortSkildring": "Ta med familie og vener! Eller kom aleine for ein hyggeleg romjulslunsj ! Vi serverer deilige smørbrød, suppe og søtt.",
+    "skildring": "Ta med familie og vener! Eller kom aleine for ein hyggeleg romjulslunsj !\n\nVi serverer deilige smørbrød, suppe og søtt.",
+    "dato": "2026-12-28",
+    "starttid": "11:00",
+    "sluttid": "16:00",
+    "arrangor": "Sølvane Matbar",
+    "bedriftId": "solvane-matbar",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31191&lang=11&mid1=153419",
+    "stikkord": ["jul", "mat"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31191&lang=11&mid1=153419",
     "sjekka": "2026-12-11"
   },
   {
@@ -2205,6 +2277,22 @@
     "arrangor": "Gloppen handballklubb GHK",
     "nettstad": "https://ghk.klubbnettside.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30888&lang=11&mid1=153419",
+    "sjekka": "2026-12-11"
+  },
+  {
+    "id": "kommune-31163",
+    "tittel": "Trivselshalleikane i friidrett",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Sandane",
+    "lokale": "Trivselshagen Bad og Idrett - Firdahallen",
+    "kortSkildring": "Påmelding innan 8. januar 2027.",
+    "dato": "2027-01-10",
+    "starttid": "12:00",
+    "sluttid": "21:00",
+    "arrangor": "Fjellhug/Vereide IL",
+    "nettstad": "https://www.fjellhugvereide.no/next/p/4192/nyheter",
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31163&lang=11&mid1=153419",
     "sjekka": "2026-12-11"
   }
 ]

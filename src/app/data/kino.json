@@ -1,26 +1,7 @@
 {
-  "henta": "2026-12-11",
+  "henta": "2026-12-12",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "tittel": "The Hunger Games: Sunrise on the Reaping",
-      "sjanger": "Eventyr, Action",
-      "aldersgrense": "12",
-      "lengd": 158,
-      "omtale": "HUNGER GAMES er tilbake på arenaen, der den unge Haymitch er valgt ut som Distrikt 12s deltaker til den andre Quarter Quell.\n\nSUNRISE ON THE REAPING er den nyeste forhistorien i Hunger Games-sagaen, og utspiller seg 24 år før hendelsene i Katniss Everdeens originale trilogi, noe som plasserer den omtrent fire tiår etter den siste fortellingen The Hunger Games: The Ballad of Songbirds & Snakes. Historien dreier seg om det skjebnesvangre året da Haymitch Abernathy, Katniss' og Peetas fremtidige mentor, blir valgt ut til å delta i den andre Quarter Quell, en begivenhet som drastisk endrer spillereglene for dødslekene. I motsetning til de vanlige to tributtene per distrikt skal hvert distrikt i stedet sende fire, noe som resulterer i 48 deltakere i arenaen – det største antallet i Panems historie, dobbelt så mange ofre og en enda lavere sjanse for overlevelse.",
-      "visingar": [
-        {
-          "dato": "2026-12-11",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10837"
-        }
-      ]
-    },
     {
       "id": "julenissens-verksted",
       "tittel": "Julenissens verksted",

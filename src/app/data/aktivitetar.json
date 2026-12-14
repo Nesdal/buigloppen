@@ -1762,10 +1762,10 @@
     "starttid": "19:00",
     "sluttid": "20:30",
     "arrangor": "Ose Kammerspel",
-    "pamelding": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
-    "nettstad": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
+    "pamelding": "https://osekammerspel.ticketco.events/no/sv/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
+    "nettstad": "https://osekammerspel.ticketco.events/no/sv/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
     "stikkord": ["jul", "musikk"],
-    "kjelde": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
+    "kjelde": "https://osekammerspel.ticketco.events/no/sv/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
     "sjekka": "2026-12-14"
   },
   {
@@ -1786,23 +1786,6 @@
     "nettstad": "https://glopperock.ticketco.events/no/nb/e/andredagsfest_2026_i_gimle",
     "stikkord": ["jul", "musikk", "dans"],
     "kjelde": "https://glopperock.ticketco.events/no/nb/e/andredagsfest_2026_i_gimle",
-    "sjekka": "2026-12-14"
-  },
-  {
-    "id": "kommune-30960",
-    "tittel": "Treffdagar i regi av Gloppen høyrselforbund",
-    "type": "arrangement",
-    "kategori": "sosialt",
-    "stad": "Sandane",
-    "lokale": "Gloppen frivilligsentral",
-    "kortSkildring": "I haust kan du møte oss på Frivillegsentralen. Vårt ønskje er å bistå mennesker med ulike høyrselsutfordringar slik at de kan meistre kvardagen på ein god måte. Velkomen!",
-    "skildring": "I haust kan du møte oss på Frivillegsentralen. Vårt ønskje er å bistå mennesker med ulike høyrselsutfordringar slik at de kan meistre kvardagen på ein god måte.\n\nVelkomen!\n\nDagar aktiviteten går føre seg\n\nDesember\n\n14.12.2026",
-    "dato": "2026-12-14",
-    "starttid": "15:00",
-    "sluttid": "17:00",
-    "arrangor": "Gloppen høyrselsforbund",
-    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30960&lang=11&mid1=153419",
-    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30960&lang=11&mid1=153419",
     "sjekka": "2026-12-14"
   },
   {
@@ -2065,6 +2048,22 @@
     "arrangor": "Breim sokn",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31195&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31195&lang=11&mid1=153419",
+    "sjekka": "2026-12-14"
+  },
+  {
+    "id": "kommune-31197",
+    "tittel": "Temakafe for kreftramma, pårørande og etterlatte",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Anna stad i Gloppen",
+    "lokale": "Felleshuset, Gotavegen 89",
+    "kortSkildring": "Temakafeen er open for kreftråka, pårørande, etterlatne og andre interesserte. Vi tek opp kreftrelaterte tema og byr på ulike faglege og kulturelle innslag.",
+    "skildring": "Temakafeen er open for kreftråka, pårørande, etterlatne og andre interesserte. Vi tek opp kreftrelaterte tema og byr på ulike faglege og kulturelle innslag. Kom innom for ein kopp kaffi og ein matbit - og hyggelig samtale med andre som har erfaringar med kreft.\n\nInga påmelding - berre kom innom.\n\nAlle er hjarteleg velkomne.\n\nVed spørsmål, kontakt Gloppen kommune ved Anita Lothe.\n\nNoter deg neste dato og tema for 2027\n\n3. februar: Seksualitet og kreft ved Karianne Røssummoen Øien, Helse Førde\n\n7. april: Sorgreaksjonar ved sjukdom og traume ved prest Vidar Bjotveit\n\n2. juni: Sommaravslutning - meir informasjon kjem",
+    "dato": "2027-01-06",
+    "starttid": "19:00",
+    "sluttid": "21:00",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31197&lang=11&mid1=153419",
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31197&lang=11&mid1=153419",
     "sjekka": "2026-12-14"
   },
   {

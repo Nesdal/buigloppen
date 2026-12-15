@@ -1966,6 +1966,25 @@
     "sjekka": "2026-12-15"
   },
   {
+    "id": "kommune-31202",
+    "tittel": "Romjulslunsj med smørbrød",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Sandane",
+    "lokale": "Sølvane Matbar",
+    "kortSkildring": "Ta med familie og vener! Eller kom åleine for ein hyggeleg romjulslunsj! Vi serverer deilige smørbrød, suppe og søtt.",
+    "skildring": "Ta med familie og vener! Eller kom åleine for ein hyggeleg romjulslunsj!\n\nVi serverer deilige smørbrød, suppe og søtt.",
+    "dato": "2026-12-27",
+    "starttid": "13:00",
+    "sluttid": "17:00",
+    "arrangor": "Sølvane Matbar",
+    "bedriftId": "solvane-matbar",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31202&lang=11&mid1=153419",
+    "stikkord": ["jul", "mat"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31202&lang=11&mid1=153419",
+    "sjekka": "2026-12-15"
+  },
+  {
     "id": "kommune-31191",
     "tittel": "Romjulslunsj med smørbrød",
     "type": "arrangement",
@@ -2162,6 +2181,23 @@
     "sluttid": "20:30",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31133&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31133&lang=11&mid1=153419",
+    "sjekka": "2026-12-15"
+  },
+  {
+    "id": "kommune-31203",
+    "tittel": "Oppstart Tekst og te på Gloppen folkebibliotek",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Sandane",
+    "lokale": "Gloppen folkebibliotek",
+    "kortSkildring": "Marthe og Per Idar les tekstar for og saman med gruppa. Det er berre å møte opp på biblioteket, inga påmelding.",
+    "dato": "2027-01-14",
+    "starttid": "12:00",
+    "sluttid": "13:30",
+    "arrangor": "Gloppen folkebibliotek",
+    "bedriftId": "gloppen-folkebibliotek",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31203&lang=11&mid1=153419",
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31203&lang=11&mid1=153419",
     "sjekka": "2026-12-15"
   }
 ]

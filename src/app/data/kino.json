@@ -164,6 +164,15 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10759"
+        },
+        {
+          "dato": "2026-12-29",
+          "tid": "17:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10867"
         }
       ]
     },
@@ -228,6 +237,15 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10756"
+        },
+        {
+          "dato": "2026-12-30",
+          "tid": "17:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10876"
         }
       ]
     },

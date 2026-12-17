@@ -1,25 +1,7 @@
 {
-  "henta": "2026-12-16",
+  "henta": "2026-12-17",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "grete-og-den-cubanske-pianisten",
-      "tittel": "Grete og den cubanske pianisten",
-      "sjanger": "Dokumentar",
-      "lengd": 73,
-      "omtale": "En varm og poetisk dokumentar om musikkens kraft, store drømmer og livets uventede vendinger.\n\nHva er sjansen for at en middelaldrende logoped fra Stavanger havner på plateinnspilling med jazzlegender i New York? Grete Skarpeid er nyskilt og i en brytningstid i livet når hun går alene på jazzkonsert på Voss, og tilfeldigvis kommer i prat med den cubansk-amerikanske stjernepianisten Aruán Ortiz. Hun spiller noen av sine egne sanger for ham fra mobilen, og møtet blir starten på et eventyr. Ortiz inviterer henne til New York, hvor hun spiller inn debutalbumet sitt med internasjonalt anerkjente musikere, og de opptrer også sammen under Havannas legendariske jazzfestival.\n\nRegissør Vigdis Nielsen følger Grete fra Voss til New York og Cuba mens hun satser alt på å oppfylle barndomsdrømmen. Veien dit krever både mot, penger og hardt arbeid, men i godt voksen alder griper Grete muligheten – det er nå eller aldri. Idet barndomsdrømmen endelig blir virkelighet, tar livet nok en uventet vending. GRETE OG DEN CUBANSKE PIANISTEN er en varm og poetisk dokumentar om musikkens kraft og å våge å følge hjertet – uansett hvor i livet man befinner seg.",
-      "visingar": [
-        {
-          "dato": "2026-12-16",
-          "tid": "11:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Engelsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10854"
-        }
-      ]
-    },
     {
       "id": "dune-part-three",
       "tittel": "Dune: Part Three",
@@ -28,15 +10,6 @@
       "lengd": 150,
       "omtale": "Alt har ledet til dette øyeblikket.\n\nWarner Bros. Pictures og Legendary Pictures presenterer DUNE: PART THREE, den episke avslutningen på den Oscar-nominerte filmskaperen Denis Villeneuves prisbelønnede trilogi.\n\nFilmen har Oscar-nominerte Timothée Chalamet, Zendaya, Jason Momoa, Oscar-nominerte Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Oscar-nominerte Charlotte Rampling, Anya Taylor-Joy og Robert Pattinson, samt Oscar-vinner Javier Bardem på rollelisten.\n\nVilleneuve regisserer etter et manus av Villeneuve og Brian K. Vaughan, basert på romanene skrevet av Frank Herbert. Filmen er produsert av Oscar-nominerte Mary Parent, Cale Boyter, Villeneuve og Tanya Lapointe, og Joe Caracciolo, og har eksekutive produsenter Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison og Jessica Derhammer.\n\nBak kameraet har Villeneuve med seg den Oscar-vinnende fotografen Linus Sandgren, den Oscar-vinnende produksjonsdesigneren Patrice Vermette, den Oscar-vinnende klipperen Joe Walker, den Oscar-nominerte kostymedesigneren Jacqueline West, den Oscar-nominerte castingansvarlige Francine Maisler og den Oscar-vinnende komponisten Hans Zimmer.\n\nWarner Bros. Pictures og Legendary Pictures presenterer en film av Denis Villeneuve, DUNE: PART THREE, på kino over hele landet fra 16. desember.",
       "visingar": [
-        {
-          "dato": "2026-12-16",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10705"
-        },
         {
           "dato": "2026-12-17",
           "tid": "19:00",

@@ -1,35 +1,7 @@
 {
-  "henta": "2026-12-17",
+  "henta": "2026-12-18",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "dune-part-three",
-      "tittel": "Dune: Part Three",
-      "sjanger": "Action, Drama, Sci-Fi",
-      "aldersgrense": "12",
-      "lengd": 150,
-      "omtale": "Alt har ledet til dette øyeblikket.\n\nWarner Bros. Pictures og Legendary Pictures presenterer DUNE: PART THREE, den episke avslutningen på den Oscar-nominerte filmskaperen Denis Villeneuves prisbelønnede trilogi.\n\nFilmen har Oscar-nominerte Timothée Chalamet, Zendaya, Jason Momoa, Oscar-nominerte Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Oscar-nominerte Charlotte Rampling, Anya Taylor-Joy og Robert Pattinson, samt Oscar-vinner Javier Bardem på rollelisten.\n\nVilleneuve regisserer etter et manus av Villeneuve og Brian K. Vaughan, basert på romanene skrevet av Frank Herbert. Filmen er produsert av Oscar-nominerte Mary Parent, Cale Boyter, Villeneuve og Tanya Lapointe, og Joe Caracciolo, og har eksekutive produsenter Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison og Jessica Derhammer.\n\nBak kameraet har Villeneuve med seg den Oscar-vinnende fotografen Linus Sandgren, den Oscar-vinnende produksjonsdesigneren Patrice Vermette, den Oscar-vinnende klipperen Joe Walker, den Oscar-nominerte kostymedesigneren Jacqueline West, den Oscar-nominerte castingansvarlige Francine Maisler og den Oscar-vinnende komponisten Hans Zimmer.\n\nWarner Bros. Pictures og Legendary Pictures presenterer en film av Denis Villeneuve, DUNE: PART THREE, på kino over hele landet fra 16. desember.",
-      "visingar": [
-        {
-          "dato": "2026-12-17",
-          "tid": "19:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10706"
-        },
-        {
-          "dato": "2026-12-20",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10711"
-        }
-      ]
-    },
     {
       "id": "avengers-doomsday",
       "tittel": "Avengers: Doomsday",
@@ -102,6 +74,25 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10841"
+        }
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "tittel": "Dune: Part Three",
+      "sjanger": "Action, Drama, Sci-Fi",
+      "aldersgrense": "12",
+      "lengd": 150,
+      "omtale": "Alt har ledet til dette øyeblikket.\n\nWarner Bros. Pictures og Legendary Pictures presenterer DUNE: PART THREE, den episke avslutningen på den Oscar-nominerte filmskaperen Denis Villeneuves prisbelønnede trilogi.\n\nFilmen har Oscar-nominerte Timothée Chalamet, Zendaya, Jason Momoa, Oscar-nominerte Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Oscar-nominerte Charlotte Rampling, Anya Taylor-Joy og Robert Pattinson, samt Oscar-vinner Javier Bardem på rollelisten.\n\nVilleneuve regisserer etter et manus av Villeneuve og Brian K. Vaughan, basert på romanene skrevet av Frank Herbert. Filmen er produsert av Oscar-nominerte Mary Parent, Cale Boyter, Villeneuve og Tanya Lapointe, og Joe Caracciolo, og har eksekutive produsenter Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison og Jessica Derhammer.\n\nBak kameraet har Villeneuve med seg den Oscar-vinnende fotografen Linus Sandgren, den Oscar-vinnende produksjonsdesigneren Patrice Vermette, den Oscar-vinnende klipperen Joe Walker, den Oscar-nominerte kostymedesigneren Jacqueline West, den Oscar-nominerte castingansvarlige Francine Maisler og den Oscar-vinnende komponisten Hans Zimmer.\n\nWarner Bros. Pictures og Legendary Pictures presenterer en film av Denis Villeneuve, DUNE: PART THREE, på kino over hele landet fra 16. desember.",
+      "visingar": [
+        {
+          "dato": "2026-12-20",
+          "tid": "19:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10711"
         }
       ]
     },

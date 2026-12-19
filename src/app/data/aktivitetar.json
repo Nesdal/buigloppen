@@ -1701,6 +1701,42 @@
     "sjekka": "2026-12-19"
   },
   {
+    "id": "ticketco-sehensucht-droemmen-om-det-uoppnaaelege",
+    "tittel": "Sehensucht - drømmen om det uoppnåelege",
+    "type": "arrangement",
+    "kategori": "kultur",
+    "stad": "Sandane",
+    "kortSkildring": "Ose Kammerspel inviterer til konsert i Sandane Kyrkje. Her får du høre stykker av blant anna Schubert, Debussy og Beethoven. Medverkande: Opus13, strykekvartett Sveinung Bjelland, piano",
+    "skildring": "Ose Kammerspel inviterer til konsert i Sandane Kyrkje. Her får du høre stykker av blant anna Schubert, Debussy og Beethoven.\n\nMedverkande:\n\nOpus13, strykekvartett\n\nSveinung Bjelland, piano\n\nIngrid Ose, fløyte\n\nMaria Ose, fløyte",
+    "dato": "2027-02-12",
+    "starttid": "19:00",
+    "sluttid": "20:30",
+    "arrangor": "Ose Kammerspel",
+    "pamelding": "https://osekammerspel.ticketco.events/no/nb/e/sehensucht__droemmen_om_det_uoppnaaelege",
+    "nettstad": "https://osekammerspel.ticketco.events/no/nb/e/sehensucht__droemmen_om_det_uoppnaaelege",
+    "stikkord": ["musikk"],
+    "kjelde": "https://osekammerspel.ticketco.events/no/nb/e/sehensucht__droemmen_om_det_uoppnaaelege",
+    "sjekka": "2026-12-19"
+  },
+  {
+    "id": "ticketco-doeden-og-piken-det-uunngaaelige-moetet",
+    "tittel": "Døden og piken - det uunngåelige møtet",
+    "type": "arrangement",
+    "kategori": "kultur",
+    "stad": "Sandane",
+    "kortSkildring": "Ose Kammerspel inviterer til konsert i Sandane Bedehus. Her får du høyre stykker av blant anna Mozart, Schubert, Adés og Debussy. Medverkande: Opus13, strykekvartett Ingrid Ose, fløyte",
+    "skildring": "Ose Kammerspel inviterer til konsert i Sandane Bedehus. Her får du høyre stykker av blant anna Mozart, Schubert, Adés og Debussy.\n\nMedverkande:\n\nOpus13, strykekvartett\n\nIngrid Ose, fløyte\n\nMaria Ose, fløyte",
+    "dato": "2027-02-13",
+    "starttid": "18:00",
+    "sluttid": "19:30",
+    "arrangor": "Ose Kammerspel",
+    "pamelding": "https://osekammerspel.ticketco.events/no/nb/e/doeden_og_piken__det_uunngaaelige_moetet",
+    "nettstad": "https://osekammerspel.ticketco.events/no/nb/e/doeden_og_piken__det_uunngaaelige_moetet",
+    "stikkord": ["musikk"],
+    "kjelde": "https://osekammerspel.ticketco.events/no/nb/e/doeden_og_piken__det_uunngaaelige_moetet",
+    "sjekka": "2026-12-19"
+  },
+  {
     "id": "kommune-31088",
     "tittel": "Open julelåve og servering på Sølvane Gard",
     "type": "arrangement",
@@ -2124,6 +2160,23 @@
     "arrangor": "Gloppen handballklubb GHK",
     "nettstad": "https://ghk.klubbnettside.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30902&lang=11&mid1=153419",
+    "sjekka": "2026-12-19"
+  },
+  {
+    "id": "kommune-31204",
+    "tittel": "Oppstart SeniorUni på Gloppen folkebibliotek",
+    "type": "arrangement",
+    "kategori": "kurs",
+    "stad": "Sandane",
+    "lokale": "Gloppen folkebibliotek",
+    "kortSkildring": "Nytt tilbod med digitale foredrag og samtalar på biblioteket. Fyrste føredrag ut: \"Autoritære lederes kunst\" med Claus Albro Hagen.",
+    "dato": "2027-01-18",
+    "starttid": "11:00",
+    "sluttid": "12:00",
+    "arrangor": "Gloppen folkebibliotek",
+    "bedriftId": "gloppen-folkebibliotek",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31204&lang=11&mid1=153419",
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31204&lang=11&mid1=153419",
     "sjekka": "2026-12-19"
   }
 ]

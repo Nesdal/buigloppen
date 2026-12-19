@@ -1,75 +1,5 @@
 [
   {
-    "id": "middag-og-jule-vinsmaking-med-linda-baroli-pa-solvane-matbar",
-    "tittel": "Middag og jule-vinsmaking med Linda \"Baroli\" på Sølvane Matbar",
-    "type": "arrangement",
-    "kategori": "sosialt",
-    "stad": "Sandane",
-    "lokale": "Sølvane Matbar",
-    "kortSkildring": "Eivind og Torstein inviterer til en koselig førjulskveld med god mat og drikke!",
-    "dato": "2026-12-18",
-    "starttid": "18:00",
-    "sluttid": "23:00",
-    "malgruppe": ["vaksne"],
-    "arrangor": "Sølvane Matbar",
-    "bedriftId": "solvane-matbar",
-    "nettstad": "https://www.visit-gloppen.no/event-details/middag-og-jule-vinsmaking-med-linda-baroli-pa-solvane-matbar",
-    "stikkord": ["jul"],
-    "kjelde": "https://www.visit-gloppen.no/event-details/middag-og-jule-vinsmaking-med-linda-baroli-pa-solvane-matbar",
-    "sjekka": "2026-12-18"
-  },
-  {
-    "id": "konsert-i-vereide-kyrkje",
-    "tittel": "Konsert i Vereide Kyrkje",
-    "type": "arrangement",
-    "kategori": "kultur",
-    "stad": "Vereide",
-    "lokale": "Vereide kyrkje",
-    "kortSkildring": "Velkomen til den tradisjonelle julekonserten i Vereide kyrkje.",
-    "dato": "2026-12-18",
-    "starttid": "19:00",
-    "sluttid": "20:30",
-    "nettstad": "https://www.visit-gloppen.no/event-details/konsert-i-vereide-kyrkje",
-    "stikkord": ["musikk"],
-    "kjelde": "https://www.visit-gloppen.no/event-details/konsert-i-vereide-kyrkje",
-    "sjekka": "2026-12-18"
-  },
-  {
-    "id": "quiz-pa-fork-tap",
-    "tittel": "Quiz på Fork Tap",
-    "type": "arrangement",
-    "kategori": "sosialt",
-    "stad": "Sandane",
-    "lokale": "Forktap",
-    "kortSkildring": "Kom innom for ei burger og quiz!",
-    "dato": "2026-12-18",
-    "starttid": "20:00",
-    "sluttid": "22:00",
-    "arrangor": "Forktap",
-    "bedriftId": "forktap",
-    "nettstad": "https://www.visit-gloppen.no/event-details/quiz-pa-fork-tap",
-    "kjelde": "https://www.visit-gloppen.no/event-details/quiz-pa-fork-tap",
-    "sjekka": "2026-12-18"
-  },
-  {
-    "id": "pubkveld-pa-gloppen-hotell",
-    "tittel": "Pubkveld på Gloppen Hotell",
-    "type": "arrangement",
-    "kategori": "sosialt",
-    "stad": "Sandane",
-    "lokale": "Gloppen Hotell",
-    "kortSkildring": "Er du klar for ein kveld med god førjulsstemning og sosialt lag?",
-    "dato": "2026-12-18",
-    "starttid": "22:00",
-    "sluttid": "02:00",
-    "malgruppe": ["vaksne"],
-    "arrangor": "Gloppen Hotell",
-    "bedriftId": "gloppen-hotell",
-    "nettstad": "https://www.visit-gloppen.no/event-details/pubkveld-pa-gloppen-hotell",
-    "kjelde": "https://www.visit-gloppen.no/event-details/pubkveld-pa-gloppen-hotell",
-    "sjekka": "2026-12-18"
-  },
-  {
     "id": "julebord-pa-solvane-matbar-7",
     "tittel": "Julebord på Sølvane Matbar",
     "type": "arrangement",
@@ -86,7 +16,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-7",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julebord-pa-solvane-matbar-7",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "julegoy-pa-solvane-matbar",
@@ -104,7 +34,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julegoy-pa-solvane-matbar",
     "stikkord": ["jul"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julegoy-pa-solvane-matbar",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "julekonsert-i-breim-kyrkje",
@@ -120,7 +50,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/julekonsert-i-breim-kyrkje",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/julekonsert-i-breim-kyrkje",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "konsert-pa-lauget-kongerokelse-pa-bitte-lille-julaften",
@@ -138,7 +68,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/konsert-pa-lauget-kongerokelse-pa-bitte-lille-julaften",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/konsert-pa-lauget-kongerokelse-pa-bitte-lille-julaften",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "konsert-knut-reiersrud-og-geir-sundstol",
@@ -155,7 +85,7 @@
     "nettstad": "https://www.visit-gloppen.no/event-details/konsert-knut-reiersrud-og-geir-sundstol",
     "stikkord": ["musikk"],
     "kjelde": "https://www.visit-gloppen.no/event-details/konsert-knut-reiersrud-og-geir-sundstol",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "strikkehelg-i-gloppen",
@@ -173,7 +103,7 @@
     "bedriftId": "gloppen-hotell",
     "nettstad": "https://www.visit-gloppen.no/event-details/strikkehelg-i-gloppen",
     "kjelde": "https://www.visit-gloppen.no/event-details/strikkehelg-i-gloppen",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "humorgalla",
@@ -189,7 +119,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10573",
     "nettstad": "https://www.visit-gloppen.no/event-details/humorgalla",
     "kjelde": "https://www.visit-gloppen.no/event-details/humorgalla",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "landsbylaurdag-10",
@@ -203,7 +133,7 @@
     "sluttid": "15:00",
     "nettstad": "https://www.visit-gloppen.no/event-details/landsbylaurdag-10",
     "kjelde": "https://www.visit-gloppen.no/event-details/landsbylaurdag-10",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "pederhusveka-2027",
@@ -219,7 +149,7 @@
     "sluttid": "20:00",
     "nettstad": "https://www.visit-gloppen.no/event-details/pederhusveka-2027",
     "kjelde": "https://www.visit-gloppen.no/event-details/pederhusveka-2027",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "norsk-countrytreff-2027",
@@ -235,7 +165,7 @@
     "sluttid": "16:00",
     "nettstad": "https://www.visit-gloppen.no/event-details/norsk-countrytreff-2027",
     "kjelde": "https://www.visit-gloppen.no/event-details/norsk-countrytreff-2027",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "gloppen-musikkfest-2027",
@@ -250,7 +180,7 @@
     "sluttid": "18:00",
     "nettstad": "https://www.visit-gloppen.no/event-details/gloppen-musikkfest-2027",
     "kjelde": "https://www.visit-gloppen.no/event-details/gloppen-musikkfest-2027",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "gloppen-u40-smaken-av-attat-2026",
@@ -1445,7 +1375,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10073",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10073",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10761",
@@ -1463,7 +1393,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10761",
     "stikkord": ["jul"],
     "kjelde": "https://ebillett.no/trivselshagen/10761",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10862",
@@ -1481,7 +1411,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10862",
     "stikkord": ["jul", "musikk", "teater", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/10862",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-9897",
@@ -1499,7 +1429,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/9897",
     "stikkord": ["dans"],
     "kjelde": "https://ebillett.no/trivselshagen/9897",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10787",
@@ -1518,7 +1448,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10787",
     "stikkord": ["musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10787",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10736",
@@ -1536,7 +1466,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10736",
     "stikkord": ["musikk", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/10736",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10533",
@@ -1554,7 +1484,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10533",
     "stikkord": ["musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10533",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10838",
@@ -1571,7 +1501,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10838",
     "nettstad": "https://ebillett.no/trivselshagen/10838",
     "kjelde": "https://ebillett.no/trivselshagen/10838",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-9935",
@@ -1588,7 +1518,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/9935",
     "stikkord": ["jul", "teater", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/9935",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10543",
@@ -1606,7 +1536,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10543",
     "stikkord": ["teater", "humor"],
     "kjelde": "https://ebillett.no/trivselshagen/10543",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10207",
@@ -1624,7 +1554,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10207",
     "stikkord": ["teater"],
     "kjelde": "https://ebillett.no/trivselshagen/10207",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10806",
@@ -1641,7 +1571,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10806",
     "nettstad": "https://ebillett.no/trivselshagen/10806",
     "kjelde": "https://ebillett.no/trivselshagen/10806",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10822",
@@ -1658,7 +1588,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10822",
     "nettstad": "https://ebillett.no/trivselshagen/10822",
     "kjelde": "https://ebillett.no/trivselshagen/10822",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10851",
@@ -1675,7 +1605,7 @@
     "pamelding": "https://ebillett.no/trivselshagen/10851",
     "nettstad": "https://ebillett.no/trivselshagen/10851",
     "kjelde": "https://ebillett.no/trivselshagen/10851",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10203",
@@ -1693,7 +1623,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10203",
     "stikkord": ["musikk", "teater"],
     "kjelde": "https://ebillett.no/trivselshagen/10203",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10868",
@@ -1711,7 +1641,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10868",
     "stikkord": ["musikk"],
     "kjelde": "https://ebillett.no/trivselshagen/10868",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "trivselshagen-10209",
@@ -1729,7 +1659,7 @@
     "nettstad": "https://ebillett.no/trivselshagen/10209",
     "stikkord": ["musikk", "teater"],
     "kjelde": "https://ebillett.no/trivselshagen/10209",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "ticketco-julekonsert-soelvane-gard-og-ose-kammerspel-med-venner",
@@ -1748,7 +1678,7 @@
     "nettstad": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://osekammerspel.ticketco.events/no/nb/e/julekonsert__soelvane_gard_og_ose_kammerspel_med_venner",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "ticketco-andredagsfest-2026-i-gimle",
@@ -1768,7 +1698,7 @@
     "nettstad": "https://glopperock.ticketco.events/no/nb/e/andredagsfest_2026_i_gimle",
     "stikkord": ["jul", "musikk", "dans"],
     "kjelde": "https://glopperock.ticketco.events/no/nb/e/andredagsfest_2026_i_gimle",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31088",
@@ -1787,7 +1717,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31088&lang=11&mid1=153419",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31088&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31132",
@@ -1806,7 +1736,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31132&lang=11&mid1=153419",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31132&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31209",
@@ -1823,7 +1753,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31209&lang=11&mid1=153419",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31209&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31110",
@@ -1840,7 +1770,7 @@
     "nettstad": "https://www.gloppen.kyrkja.no/",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31110&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31194",
@@ -1857,7 +1787,7 @@
     "nettstad": "https://www.gloppen.kyrkja.no/",
     "stikkord": ["jul", "musikk"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31194&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31111",
@@ -1873,7 +1803,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31111&lang=11&mid1=153419",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31111&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-25914",
@@ -1891,7 +1821,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=25914&lang=11&mid1=153419",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=25914&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31113",
@@ -1908,7 +1838,7 @@
     "nettstad": "https://www.gloppen.kyrkja.no/",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31113&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31080",
@@ -1926,7 +1856,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31080&lang=11&mid1=153419",
     "stikkord": ["jul"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31080&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31207",
@@ -1943,7 +1873,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31207&lang=11&mid1=153419",
     "stikkord": ["musikk"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31207&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31202",
@@ -1962,7 +1892,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31202&lang=11&mid1=153419",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31202&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31191",
@@ -1981,7 +1911,7 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31191&lang=11&mid1=153419",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31191&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31177",
@@ -1998,7 +1928,7 @@
     "arrangor": "Showtime Sogn - Musikalskule",
     "nettstad": "https://showtimesogn.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31177&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31124",
@@ -2014,7 +1944,7 @@
     "arrangor": "Kyrkja i Gloppen",
     "nettstad": "https://www.gloppen.kyrkja.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31124&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31184",
@@ -2031,7 +1961,7 @@
     "arrangor": "Fleire arrangørar",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31184&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31184&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31195",
@@ -2047,7 +1977,7 @@
     "arrangor": "Breim sokn",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31195&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31195&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31197",
@@ -2063,7 +1993,7 @@
     "sluttid": "21:00",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31197&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31197&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31019",
@@ -2081,7 +2011,7 @@
     "bedriftId": "trivselshagen-bad-og-idrett",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31019&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31019&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-30901",
@@ -2097,7 +2027,7 @@
     "arrangor": "Gloppen handballklubb GHK",
     "nettstad": "https://ghk.klubbnettside.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30901&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-30888",
@@ -2113,7 +2043,7 @@
     "arrangor": "Gloppen handballklubb GHK",
     "nettstad": "https://ghk.klubbnettside.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30888&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31163",
@@ -2129,7 +2059,7 @@
     "arrangor": "Fjellhug/Vereide IL",
     "nettstad": "https://www.fjellhugvereide.no/next/p/4192/nyheter",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31163&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31201",
@@ -2146,7 +2076,7 @@
     "bedriftId": "gloppen-folkebibliotek",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31201&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31201&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31133",
@@ -2161,7 +2091,7 @@
     "sluttid": "20:30",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31133&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31133&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-31203",
@@ -2178,7 +2108,7 @@
     "bedriftId": "gloppen-folkebibliotek",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31203&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31203&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   },
   {
     "id": "kommune-30902",
@@ -2194,6 +2124,6 @@
     "arrangor": "Gloppen handballklubb GHK",
     "nettstad": "https://ghk.klubbnettside.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30902&lang=11&mid1=153419",
-    "sjekka": "2026-12-18"
+    "sjekka": "2026-12-19"
   }
 ]

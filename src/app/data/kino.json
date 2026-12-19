@@ -1,5 +1,5 @@
 {
-  "henta": "2026-12-18",
+  "henta": "2026-12-19",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
     {
@@ -10,15 +10,6 @@
       "lengd": 149,
       "omtale": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.\n\nAVENGERS: DOOMSDAY inneholder flere sekvenser med blinkende lys som kan påvirke personer med fotosensitiv epilepsi eller annen lysfølsomhet.",
       "visingar": [
-        {
-          "dato": "2026-12-18",
-          "tid": "19:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10726"
-        },
         {
           "dato": "2026-12-19",
           "tid": "19:00",

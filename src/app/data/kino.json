@@ -1,35 +1,7 @@
 {
-  "henta": "2026-12-19",
+  "henta": "2026-12-20",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "avengers-doomsday",
-      "tittel": "Avengers: Doomsday",
-      "sjanger": "Action, Eventyr, Superheltfilm",
-      "aldersgrense": "12",
-      "lengd": 149,
-      "omtale": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.\n\nAVENGERS: DOOMSDAY inneholder flere sekvenser med blinkende lys som kan påvirke personer med fotosensitiv epilepsi eller annen lysfølsomhet.",
-      "visingar": [
-        {
-          "dato": "2026-12-19",
-          "tid": "19:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10833"
-        },
-        {
-          "dato": "2026-12-28",
-          "tid": "20:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10866"
-        }
-      ]
-    },
     {
       "id": "katten-med-hatten",
       "tittel": "Katten med hatten",
@@ -258,6 +230,25 @@
           "tale": "Original tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10846"
+        }
+      ]
+    },
+    {
+      "id": "avengers-doomsday",
+      "tittel": "Avengers: Doomsday",
+      "sjanger": "Action, Eventyr, Superheltfilm",
+      "aldersgrense": "12",
+      "lengd": 149,
+      "omtale": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.\n\nAVENGERS: DOOMSDAY inneholder flere sekvenser med blinkende lys som kan påvirke personer med fotosensitiv epilepsi eller annen lysfølsomhet.",
+      "visingar": [
+        {
+          "dato": "2026-12-28",
+          "tid": "20:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10866"
         }
       ]
     }

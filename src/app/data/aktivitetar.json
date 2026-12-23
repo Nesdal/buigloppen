@@ -1732,6 +1732,23 @@
     "sjekka": "2026-12-23"
   },
   {
+    "id": "kommune-31215",
+    "tittel": "Julemøte i Pinsekyrkja Sion",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Anna stad i Gloppen",
+    "lokale": "Pinsekyrkja Sion",
+    "kortSkildring": "Gang rundt juletreet. Kaffikos rundt småbord. Saft til barna. Alle er hjerteleg velkomne!",
+    "skildring": "Gang rundt juletreet. Kaffikos rundt småbord. Saft til barna.\n\nAlle er hjerteleg velkomne!",
+    "dato": "2026-12-26",
+    "starttid": "15:00",
+    "sluttid": "16:30",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31215&lang=11&mid1=153419",
+    "stikkord": ["jul"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31215&lang=11&mid1=153419",
+    "sjekka": "2026-12-23"
+  },
+  {
     "id": "kommune-31207",
     "tittel": "Punkrock - Kveld på Reed Kroa",
     "type": "arrangement",
@@ -1765,6 +1782,24 @@
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31202&lang=11&mid1=153419",
     "stikkord": ["jul", "mat"],
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31202&lang=11&mid1=153419",
+    "sjekka": "2026-12-23"
+  },
+  {
+    "id": "kommune-31217",
+    "tittel": "Romjulscup i Hyen",
+    "type": "arrangement",
+    "kategori": "idrett",
+    "stad": "Hyen",
+    "lokale": "Hyen idrettshall/gymsal",
+    "kortSkildring": "Gymsalen er passlig stor så vi køyrer 3x3 i kampane. På kvart lag må det være 3-5 pers. Vidare info om oppsett og reglar kjem etter kvart.",
+    "skildring": "Gymsalen er passlig stor så vi køyrer 3x3 i kampane.\n\nPå kvart lag må det være 3-5 pers.\n\nVidare info om oppsett og reglar kjem etter kvart.\n\nFor spørsmål og påmelding av lag, ta kontakt med Per Inge Straume på mobilnummer 41471421 - hugs og send med lagnavn.",
+    "dato": "2026-12-27",
+    "starttid": "16:00",
+    "sluttid": "19:00",
+    "arrangor": "Hyen fotball",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31217&lang=11&mid1=153419",
+    "stikkord": ["jul"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31217&lang=11&mid1=153419",
     "sjekka": "2026-12-23"
   },
   {
@@ -1906,6 +1941,24 @@
     "arrangor": "Fleire arrangørar",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31184&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31184&lang=11&mid1=153419",
+    "sjekka": "2026-12-23"
+  },
+  {
+    "id": "kommune-31216",
+    "tittel": "Juletrefest på Reedtunet",
+    "type": "arrangement",
+    "kategori": "sosialt",
+    "stad": "Breim",
+    "lokale": "Reedtunet",
+    "kortSkildring": "Det blir servering, åresal, sang og musikk. Velkomen!",
+    "skildring": "Det blir servering, åresal, sang og musikk.\n\nVelkomen!",
+    "dato": "2027-01-06",
+    "starttid": "16:00",
+    "sluttid": "18:00",
+    "arrangor": "Breim Bygdekvinnelag",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31216&lang=11&mid1=153419",
+    "stikkord": ["jul", "musikk"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31216&lang=11&mid1=153419",
     "sjekka": "2026-12-23"
   },
   {
@@ -2086,6 +2139,42 @@
     "bedriftId": "gloppen-folkebibliotek",
     "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31204&lang=11&mid1=153419",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31204&lang=11&mid1=153419",
+    "sjekka": "2026-12-23"
+  },
+  {
+    "id": "kommune-31143",
+    "tittel": "Teaterhelg Firda vgs for 8-10. klasse",
+    "type": "arrangement",
+    "kategori": "kultur",
+    "stad": "Sandane",
+    "lokale": "Firda vidaregåande skule",
+    "kortSkildring": "Tre dagar med teaterklassar med dramalærarar ved Firda vgs og scenekamp med Jeff Pedersen. Mat og overnatting er ordna – og søndag avsluttar vi med visning for alle som er med. Har du noko eige?",
+    "skildring": "Tre dagar med teaterklassar med dramalærarar ved Firda vgs og scenekamp med Jeff Pedersen. Mat og overnatting er ordna – og søndag avsluttar vi med visning for alle som er med. Har du noko eige? Ta det med – det kan bli ein del av visninga.\n\nDet vil bli servert middag, lunsj og frokost.\n\nVi sender også ut meir informasjon når dansehelga nærmer seg!\n\nHar du spørsmål, ta kontakt med geir.baldersheim.leirvag@vlfk.no\n\nPåmeldingsfrist er 8. januar 2027.\n\nPåmelding her!",
+    "dato": "2027-01-22",
+    "sluttdato": "2027-01-24",
+    "starttid": "18:00",
+    "arrangor": "Musikk, dans, drama på Firda vgs",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31143&lang=11&mid1=153419",
+    "stikkord": ["musikk", "mat"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31143&lang=11&mid1=153419",
+    "sjekka": "2026-12-23"
+  },
+  {
+    "id": "kommune-31144",
+    "tittel": "Dansehelg Firda vgs for 8-10. klasse",
+    "type": "arrangement",
+    "kategori": "kurs",
+    "stad": "Sandane",
+    "lokale": "Firda vidaregåande skule",
+    "kortSkildring": "Tre dagar med danseklassar og workshop med Kristian Vindenes, danselærarar ved Firda vgs og ECS dansekompani. Mat og overnatting er ordna – og søndag avsluttar vi med visning for alle som er med.",
+    "skildring": "Tre dagar med danseklassar og workshop med Kristian Vindenes, danselærarar ved Firda vgs og ECS dansekompani. Mat og overnatting er ordna – og søndag avsluttar vi med visning for alle som er med. Har du noko eige? Ta det med – det kan bli ein del av visninga.\n\nDet vil bli servert middag, lunsj og frokost.\n\nVi sender også ut meir informasjon når dansehelga nærmer seg!\n\nHar du spørsmål, ta kontakt med geir.baldersheim.leirvag@vlfk.no\n\nPåmeldingsfrist er 8. januar 2027.\n\nPåmelding her!",
+    "dato": "2027-01-22",
+    "sluttdato": "2027-01-24",
+    "starttid": "18:00",
+    "arrangor": "Musikk, dans, drama på Firda vgs",
+    "nettstad": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31144&lang=11&mid1=153419",
+    "stikkord": ["musikk", "mat"],
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=31144&lang=11&mid1=153419",
     "sjekka": "2026-12-23"
   }
 ]

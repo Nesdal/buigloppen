@@ -2107,5 +2107,21 @@
     "nettstad": "https://ghk.klubbnettside.no/",
     "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30889&lang=11&mid1=153419",
     "sjekka": "2026-12-25"
+  },
+  {
+    "id": "kommune-30890",
+    "tittel": "Handball menn 3. divisjon - GHK – NHHI",
+    "type": "arrangement",
+    "kategori": "idrett",
+    "stad": "Sandane",
+    "lokale": "Trivselshallen, bane 2",
+    "kortSkildring": "Bortekampar og ev. endringar finn du her.",
+    "dato": "2027-01-24",
+    "starttid": "14:00",
+    "sluttid": "15:30",
+    "arrangor": "Gloppen handballklubb GHK",
+    "nettstad": "https://ghk.klubbnettside.no/",
+    "kjelde": "https://www.gloppen.kommune.no/Kalender/CalendarEvent.aspx?Id=30890&lang=11&mid1=153419",
+    "sjekka": "2026-12-25"
   }
 ]

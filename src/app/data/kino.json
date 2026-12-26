@@ -1,5 +1,5 @@
 {
-  "henta": "2026-12-25",
+  "henta": "2026-12-26",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
     {
@@ -9,24 +9,6 @@
       "lengd": 77,
       "omtale": "De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens beste ferie. Vel fremme i Syden venter rar mat, uforståelig språk og et hotell som faller fra hverandre.\n\nDrømmeferien ser likevel ut til å være reddet når de får et ledig rom på luksushotellet Gran Diosa. Det bukkene ikke vet, er at Trollet er hotelldirektør, og at det å bli spist er inkludert i «all inclusive»-pakka.",
       "visingar": [
-        {
-          "dato": "2026-12-25",
-          "tid": "13:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10751"
-        },
-        {
-          "dato": "2026-12-25",
-          "tid": "15:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10752"
-        },
         {
           "dato": "2026-12-26",
           "tid": "13:00",
@@ -44,42 +26,6 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10867"
-        }
-      ]
-    },
-    {
-      "id": "viqueens",
-      "tittel": "ViQueens",
-      "sjanger": "Familiefilm",
-      "lengd": 95,
-      "omtale": "\"ViQueens\" er en eventyrlig historie om mot, vennskap og at enhver generasjon er en ny begynnelse.\n\nFilmen er utviklet av Veslemøy Ruud Zwart og Harald Zwart, der Veslemøy Ruud Zwart er produsent og medforfatter, og Harald Zwart er regissør og medforfatter.\n\nI vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.\n\nReisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass. Underveis oppdager de en større verden - og en større sannhet: Foreldrene deres er ikke heltene de trodde, men brutale plyndrere. Fast bestemt på å ikke bli som dem, vender de hjem med ny kunnskap og gaver fra venner som er mer verdifulle enn noe som kan tas med makt. Med papirdrager og fyrverkeri overrumpler de den overtroiske hæren til onkel Lars - og forandrer å «reise viking» for alltid.\n\nViQueens er et hjertevarmt, actionfylt eventyr om mot, vennskap - og at hver generasjon er en ny begynnelse.",
-      "visingar": [
-        {
-          "dato": "2026-12-25",
-          "tid": "17:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10753"
-        },
-        {
-          "dato": "2026-12-27",
-          "tid": "17:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10758"
-        },
-        {
-          "dato": "2026-12-28",
-          "tid": "15:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10834"
         }
       ]
     },
@@ -117,6 +63,33 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10876"
+        }
+      ]
+    },
+    {
+      "id": "viqueens",
+      "tittel": "ViQueens",
+      "sjanger": "Familiefilm",
+      "lengd": 95,
+      "omtale": "\"ViQueens\" er en eventyrlig historie om mot, vennskap og at enhver generasjon er en ny begynnelse.\n\nFilmen er utviklet av Veslemøy Ruud Zwart og Harald Zwart, der Veslemøy Ruud Zwart er produsent og medforfatter, og Harald Zwart er regissør og medforfatter.\n\nI vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.\n\nReisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass. Underveis oppdager de en større verden - og en større sannhet: Foreldrene deres er ikke heltene de trodde, men brutale plyndrere. Fast bestemt på å ikke bli som dem, vender de hjem med ny kunnskap og gaver fra venner som er mer verdifulle enn noe som kan tas med makt. Med papirdrager og fyrverkeri overrumpler de den overtroiske hæren til onkel Lars - og forandrer å «reise viking» for alltid.\n\nViQueens er et hjertevarmt, actionfylt eventyr om mot, vennskap - og at hver generasjon er en ny begynnelse.",
+      "visingar": [
+        {
+          "dato": "2026-12-27",
+          "tid": "17:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10758"
+        },
+        {
+          "dato": "2026-12-28",
+          "tid": "15:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10834"
         }
       ]
     },

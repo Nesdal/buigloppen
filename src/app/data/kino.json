@@ -1,34 +1,7 @@
 {
-  "henta": "2026-12-26",
+  "henta": "2026-12-27",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "bukkene-bruse-drar-til-syden",
-      "tittel": "Bukkene Bruse drar til Syden",
-      "aldersgrense": "A",
-      "lengd": 77,
-      "omtale": "De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens beste ferie. Vel fremme i Syden venter rar mat, uforståelig språk og et hotell som faller fra hverandre.\n\nDrømmeferien ser likevel ut til å være reddet når de får et ledig rom på luksushotellet Gran Diosa. Det bukkene ikke vet, er at Trollet er hotelldirektør, og at det å bli spist er inkludert i «all inclusive»-pakka.",
-      "visingar": [
-        {
-          "dato": "2026-12-26",
-          "tid": "13:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10759"
-        },
-        {
-          "dato": "2026-12-29",
-          "tid": "17:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10867"
-        }
-      ]
-    },
     {
       "id": "angry-birds-3",
       "tittel": "Angry Birds 3",
@@ -37,15 +10,6 @@
       "lengd": 97,
       "omtale": "Angry Birds er tilbake, nå med nye fuglunger!\n\nRed møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.",
       "visingar": [
-        {
-          "dato": "2026-12-26",
-          "tid": "15:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10754"
-        },
         {
           "dato": "2026-12-27",
           "tid": "15:00",
@@ -165,6 +129,24 @@
           "tale": "Original tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10866"
+        }
+      ]
+    },
+    {
+      "id": "bukkene-bruse-drar-til-syden",
+      "tittel": "Bukkene Bruse drar til Syden",
+      "aldersgrense": "A",
+      "lengd": 77,
+      "omtale": "De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens beste ferie. Vel fremme i Syden venter rar mat, uforståelig språk og et hotell som faller fra hverandre.\n\nDrømmeferien ser likevel ut til å være reddet når de får et ledig rom på luksushotellet Gran Diosa. Det bukkene ikke vet, er at Trollet er hotelldirektør, og at det å bli spist er inkludert i «all inclusive»-pakka.",
+      "visingar": [
+        {
+          "dato": "2026-12-29",
+          "tid": "17:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10867"
         }
       ]
     }

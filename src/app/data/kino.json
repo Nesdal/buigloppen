@@ -1,35 +1,7 @@
 {
-  "henta": "2026-12-27",
+  "henta": "2026-12-28",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "angry-birds-3",
-      "tittel": "Angry Birds 3",
-      "sjanger": "Animasjon, Barnefilm",
-      "aldersgrense": "A",
-      "lengd": 97,
-      "omtale": "Angry Birds er tilbake, nå med nye fuglunger!\n\nRed møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.",
-      "visingar": [
-        {
-          "dato": "2026-12-27",
-          "tid": "15:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10756"
-        },
-        {
-          "dato": "2026-12-30",
-          "tid": "17:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10876"
-        }
-      ]
-    },
     {
       "id": "viqueens",
       "tittel": "ViQueens",
@@ -38,15 +10,6 @@
       "omtale": "\"ViQueens\" er en eventyrlig historie om mot, vennskap og at enhver generasjon er en ny begynnelse.\n\nFilmen er utviklet av Veslemøy Ruud Zwart og Harald Zwart, der Veslemøy Ruud Zwart er produsent og medforfatter, og Harald Zwart er regissør og medforfatter.\n\nI vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.\n\nReisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass. Underveis oppdager de en større verden - og en større sannhet: Foreldrene deres er ikke heltene de trodde, men brutale plyndrere. Fast bestemt på å ikke bli som dem, vender de hjem med ny kunnskap og gaver fra venner som er mer verdifulle enn noe som kan tas med makt. Med papirdrager og fyrverkeri overrumpler de den overtroiske hæren til onkel Lars - og forandrer å «reise viking» for alltid.\n\nViQueens er et hjertevarmt, actionfylt eventyr om mot, vennskap - og at hver generasjon er en ny begynnelse.",
       "visingar": [
         {
-          "dato": "2026-12-27",
-          "tid": "17:30",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10758"
-        },
-        {
           "dato": "2026-12-28",
           "tid": "15:00",
           "sal": "Gloppen Kino",
@@ -54,34 +17,6 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10834"
-        }
-      ]
-    },
-    {
-      "id": "i-play-rocky",
-      "tittel": "I Play Rocky",
-      "sjanger": "Drama, Komedie",
-      "aldersgrense": "9",
-      "lengd": 128,
-      "omtale": "\"Uimotståelig sjarmbombe\" - DN\n\nI PLAY ROCKY forteller den utrolige historien om hvordan en ukjent skuespiller ved navn Sylvester Stallone mot alle odds fikk laget det som skulle bli et av de største fenomenene i Hollywoods historie: ROCKY - med han selv i hovedrollen.\n\nI PLAY ROCKY er regissert av Peter Farrelly som vant Oscar for GREEN BOOK. Hovedrolleinnehaver Anthony Ippolito leverer en glimrende skuespillerprestasjon som Sylvester Stallone.\n\nI 2026 er det 50 år siden den opprinnelige ROCKY-filmen hadde kinopremiere i USA. Filmen ble et enormt fenomen, vant Oscar for beste film og gjorde Sylvester Stallone til en filmstjerne over natten. Med stort hjerte og mye humor forteller I PLAY ROCKY den utrolige historien om hvordan Stallone fikk ideen og skrev manus til filmen - og insisterte på at bare han kunne spille Rocky Balboa.\n\nPRESSEN OM FILMEN:\n\n\"Aldeles vidunderlig ... Uimotståelig sjarmbombe\" - Dagens Næringsliv\n\n\"Man får lyst til å juble\" - NRK\n\n\"For en lykkepille! En nytelse fra start til slutt\" - Moviezine\n\n\"En feelgood-film med knockout-effekt ... en underholdende hyllest til pågangsmot, drømmer og filmhistorie\" - Cinema\n\n\"En feelgood-film med både hjerte og hjerne (...) Og det er unektelig godt gjort å få en klassisk historie om å følge drømmen sin til å føles så forfriskende\" - Kulturplattformen TBA\n\n\"Uimotståelig crowdpleaser\" - Awards Buzz\n\n«Sterk, rørende og inspirerende» – Deadline\n\n«Filmen har den samme magien og gløden som ROCKY-filmen fra 1976» – Variety",
-      "visingar": [
-        {
-          "dato": "2026-12-27",
-          "tid": "20:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10845"
-        },
-        {
-          "dato": "2026-12-30",
-          "tid": "20:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10853"
         }
       ]
     },
@@ -135,6 +70,7 @@
     {
       "id": "bukkene-bruse-drar-til-syden",
       "tittel": "Bukkene Bruse drar til Syden",
+      "sjanger": "Animasjon, Barnefilm",
       "aldersgrense": "A",
       "lengd": 77,
       "omtale": "De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens beste ferie. Vel fremme i Syden venter rar mat, uforståelig språk og et hotell som faller fra hverandre.\n\nDrømmeferien ser likevel ut til å være reddet når de får et ledig rom på luksushotellet Gran Diosa. Det bukkene ikke vet, er at Trollet er hotelldirektør, og at det å bli spist er inkludert i «all inclusive»-pakka.",
@@ -147,6 +83,44 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10867"
+        }
+      ]
+    },
+    {
+      "id": "angry-birds-3",
+      "tittel": "Angry Birds 3",
+      "sjanger": "Animasjon, Barnefilm",
+      "aldersgrense": "A",
+      "lengd": 97,
+      "omtale": "Angry Birds er tilbake, nå med nye fuglunger!\n\nRed møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.",
+      "visingar": [
+        {
+          "dato": "2026-12-30",
+          "tid": "17:30",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Norsk tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10876"
+        }
+      ]
+    },
+    {
+      "id": "i-play-rocky",
+      "tittel": "I Play Rocky",
+      "sjanger": "Drama, Komedie",
+      "aldersgrense": "9",
+      "lengd": 128,
+      "omtale": "\"Uimotståelig sjarmbombe\" - DN\n\nI PLAY ROCKY forteller den utrolige historien om hvordan en ukjent skuespiller ved navn Sylvester Stallone mot alle odds fikk laget det som skulle bli et av de største fenomenene i Hollywoods historie: ROCKY - med han selv i hovedrollen.\n\nI PLAY ROCKY er regissert av Peter Farrelly som vant Oscar for GREEN BOOK. Hovedrolleinnehaver Anthony Ippolito leverer en glimrende skuespillerprestasjon som Sylvester Stallone.\n\nI 2026 er det 50 år siden den opprinnelige ROCKY-filmen hadde kinopremiere i USA. Filmen ble et enormt fenomen, vant Oscar for beste film og gjorde Sylvester Stallone til en filmstjerne over natten. Med stort hjerte og mye humor forteller I PLAY ROCKY den utrolige historien om hvordan Stallone fikk ideen og skrev manus til filmen - og insisterte på at bare han kunne spille Rocky Balboa.\n\nPRESSEN OM FILMEN:\n\n\"Aldeles vidunderlig ... Uimotståelig sjarmbombe\" - Dagens Næringsliv\n\n\"Man får lyst til å juble\" - NRK\n\n\"For en lykkepille! En nytelse fra start til slutt\" - Moviezine\n\n\"En feelgood-film med knockout-effekt ... en underholdende hyllest til pågangsmot, drømmer og filmhistorie\" - Cinema\n\n\"En feelgood-film med både hjerte og hjerne (...) Og det er unektelig godt gjort å få en klassisk historie om å følge drømmen sin til å føles så forfriskende\" - Kulturplattformen TBA\n\n\"Uimotståelig crowdpleaser\" - Awards Buzz\n\n«Sterk, rørende og inspirerende» – Deadline\n\n«Filmen har den samme magien og gløden som ROCKY-filmen fra 1976» – Variety",
+      "visingar": [
+        {
+          "dato": "2026-12-30",
+          "tid": "20:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10853"
         }
       ]
     }

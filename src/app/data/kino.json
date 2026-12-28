@@ -1,72 +1,7 @@
 {
-  "henta": "2026-12-28",
+  "henta": "2026-12-29",
   "kjelde": "https://ebillett.no/trivselshagen/events/daily",
   "filmar": [
-    {
-      "id": "viqueens",
-      "tittel": "ViQueens",
-      "sjanger": "Familiefilm",
-      "lengd": 95,
-      "omtale": "\"ViQueens\" er en eventyrlig historie om mot, vennskap og at enhver generasjon er en ny begynnelse.\n\nFilmen er utviklet av Veslemøy Ruud Zwart og Harald Zwart, der Veslemøy Ruud Zwart er produsent og medforfatter, og Harald Zwart er regissør og medforfatter.\n\nI vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.\n\nReisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass. Underveis oppdager de en større verden - og en større sannhet: Foreldrene deres er ikke heltene de trodde, men brutale plyndrere. Fast bestemt på å ikke bli som dem, vender de hjem med ny kunnskap og gaver fra venner som er mer verdifulle enn noe som kan tas med makt. Med papirdrager og fyrverkeri overrumpler de den overtroiske hæren til onkel Lars - og forandrer å «reise viking» for alltid.\n\nViQueens er et hjertevarmt, actionfylt eventyr om mot, vennskap - og at hver generasjon er en ny begynnelse.",
-      "visingar": [
-        {
-          "dato": "2026-12-28",
-          "tid": "15:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Norsk tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10834"
-        }
-      ]
-    },
-    {
-      "id": "jumanji-open-world",
-      "tittel": "Jumanji: Open World",
-      "sjanger": "Action, Eventyr, Komedie",
-      "aldersgrense": "9",
-      "lengd": 120,
-      "omtale": "OUR WORLD. NEW RULES. ONE FINAL GAME.\n\nDenne julen gjenforenes Dwayne Johnson, Jack Black, Kevin Hart og Karen Gillan i Jumanji: Open World – det vanvittig morsomme siste kapittelet i den verdenskjente og elskede action- og eventyrtrilogien. Heltene våre har sluppet levende fra Jumanjis farlige jungler før, men denne gangen bryter Jumanji ut av spillkonsollen og slipper kaoset løs i vår verden.",
-      "visingar": [
-        {
-          "dato": "2026-12-28",
-          "tid": "17:15",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10843"
-        },
-        {
-          "dato": "2026-12-29",
-          "tid": "19:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10846"
-        }
-      ]
-    },
-    {
-      "id": "avengers-doomsday",
-      "tittel": "Avengers: Doomsday",
-      "sjanger": "Action, Eventyr, Superheltfilm",
-      "aldersgrense": "12",
-      "lengd": 149,
-      "omtale": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.\n\nAVENGERS: DOOMSDAY inneholder flere sekvenser med blinkende lys som kan påvirke personer med fotosensitiv epilepsi eller annen lysfølsomhet.",
-      "visingar": [
-        {
-          "dato": "2026-12-28",
-          "tid": "20:00",
-          "sal": "Gloppen Kino",
-          "format": "2D",
-          "tale": "Original tale",
-          "tekst": "Norsk tekst",
-          "billett": "https://ebillett.no/trivselshagen/10866"
-        }
-      ]
-    },
     {
       "id": "bukkene-bruse-drar-til-syden",
       "tittel": "Bukkene Bruse drar til Syden",
@@ -83,6 +18,25 @@
           "tale": "Norsk tale",
           "tekst": "Norsk tekst",
           "billett": "https://ebillett.no/trivselshagen/10867"
+        }
+      ]
+    },
+    {
+      "id": "jumanji-open-world",
+      "tittel": "Jumanji: Open World",
+      "sjanger": "Action, Eventyr, Komedie",
+      "aldersgrense": "9",
+      "lengd": 120,
+      "omtale": "OUR WORLD. NEW RULES. ONE FINAL GAME.\n\nDenne julen gjenforenes Dwayne Johnson, Jack Black, Kevin Hart og Karen Gillan i Jumanji: Open World – det vanvittig morsomme siste kapittelet i den verdenskjente og elskede action- og eventyrtrilogien. Heltene våre har sluppet levende fra Jumanjis farlige jungler før, men denne gangen bryter Jumanji ut av spillkonsollen og slipper kaoset løs i vår verden.",
+      "visingar": [
+        {
+          "dato": "2026-12-29",
+          "tid": "19:00",
+          "sal": "Gloppen Kino",
+          "format": "2D",
+          "tale": "Original tale",
+          "tekst": "Norsk tekst",
+          "billett": "https://ebillett.no/trivselshagen/10846"
         }
       ]
     },
@@ -111,7 +65,7 @@
       "sjanger": "Drama, Komedie",
       "aldersgrense": "9",
       "lengd": 128,
-      "omtale": "\"Uimotståelig sjarmbombe\" - DN\n\nI PLAY ROCKY forteller den utrolige historien om hvordan en ukjent skuespiller ved navn Sylvester Stallone mot alle odds fikk laget det som skulle bli et av de største fenomenene i Hollywoods historie: ROCKY - med han selv i hovedrollen.\n\nI PLAY ROCKY er regissert av Peter Farrelly som vant Oscar for GREEN BOOK. Hovedrolleinnehaver Anthony Ippolito leverer en glimrende skuespillerprestasjon som Sylvester Stallone.\n\nI 2026 er det 50 år siden den opprinnelige ROCKY-filmen hadde kinopremiere i USA. Filmen ble et enormt fenomen, vant Oscar for beste film og gjorde Sylvester Stallone til en filmstjerne over natten. Med stort hjerte og mye humor forteller I PLAY ROCKY den utrolige historien om hvordan Stallone fikk ideen og skrev manus til filmen - og insisterte på at bare han kunne spille Rocky Balboa.\n\nPRESSEN OM FILMEN:\n\n\"Aldeles vidunderlig ... Uimotståelig sjarmbombe\" - Dagens Næringsliv\n\n\"Man får lyst til å juble\" - NRK\n\n\"For en lykkepille! En nytelse fra start til slutt\" - Moviezine\n\n\"En feelgood-film med knockout-effekt ... en underholdende hyllest til pågangsmot, drømmer og filmhistorie\" - Cinema\n\n\"En feelgood-film med både hjerte og hjerne (...) Og det er unektelig godt gjort å få en klassisk historie om å følge drømmen sin til å føles så forfriskende\" - Kulturplattformen TBA\n\n\"Uimotståelig crowdpleaser\" - Awards Buzz\n\n«Sterk, rørende og inspirerende» – Deadline\n\n«Filmen har den samme magien og gløden som ROCKY-filmen fra 1976» – Variety",
+      "omtale": "\"Uimotståelig sjarmbombe\" - DN\n\nI PLAY ROCKY forteller den utrolige historien om hvordan en ukjent skuespiller ved navn Sylvester Stallone mot alle odds fikk laget det som skulle bli et av de største fenomenene i Hollywoods historie: ROCKY - med han selv i hovedrollen.\n\nI PLAY ROCKY er regissert av Peter Farrelly som vant Oscar for GREEN BOOK. Hovedrolleinnehaver Anthony Ippolito leverer en glimrende skuespillerprestasjon som Sylvester Stallone.\n\nI 2026 er det 50 år siden den opprinnelige ROCKY-filmen hadde kinopremiere i USA. Filmen ble et enormt fenomen, vant Oscar for beste film og gjorde Sylvester Stallone til en filmstjerne over natten. Med stort hjerte og mye humor forteller I PLAY ROCKY den utrolige historien om hvordan Stallone fikk ideen og skrev manus til filmen - og insisterte på at bare han kunne spille Rocky Balboa.\n\nPRESSEN OM FILMEN:\n\n\"Aldeles vidunderlig ... Uimotståelig sjarmbombe\" - Dagens Næringsliv\n\n\"Man får lyst til å juble\" - NRK\n\n\"For en lykkepille! En nytelse fra start til slutt\" - Moviezine\n\n\"Herlig ... Godt spilt og rørende fortalt om da Stallone ble Rocky\" - Adresseavisen\n\n\"En feelgood-film med knockout-effekt ... en underholdende hyllest til pågangsmot, drømmer og filmhistorie\" - Cinema\n\n\"En feelgood-film med både hjerte og hjerne (...) Og det er unektelig godt gjort å få en klassisk historie om å følge drømmen sin til å føles så forfriskende\" - Kulturplattformen TBA\n\n\"Uimotståelig crowdpleaser\" - Awards Buzz\n\n«Sterk, rørende og inspirerende» – Deadline\n\n«Filmen har den samme magien og gløden som ROCKY-filmen fra 1976» – Variety",
       "visingar": [
         {
           "dato": "2026-12-30",
